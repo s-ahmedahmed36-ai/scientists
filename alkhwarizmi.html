@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الخوارزمي — al-Khwārizmī · ثروة فكرية</title>
+<meta name="description" content="حياته، وكتبه واحدًا واحدًا، والمسألة التي صارت علمًا، والكتاب الذي صار اسمه كلمة في كل لغة.">
+<meta name="theme-color" content="#08090B">
+<meta property="og:title" content="الخوارزمي · ثروة فكرية">
+<meta property="og:description" content="حياته، وكتبه واحدًا واحدًا، والمسألة التي صارت علمًا، والكتاب الذي صار اسمه كلمة في كل لغة.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ثروة فكرية">
+<link rel="stylesheet" href="fonts.css">
+<style>
+/* ==========================================================================
+   ثروة فكرية — archive design system
+   dark ground · hairline grid · mono metadata · one acid accent
+   ========================================================================== */
+
+:root{
+  --bg:#08090B;
+  --bg-1:#0B0D10;
+  --panel:#0D1014;
+  --line:#191D23;
+  --line-2:#252C34;
+  --ink:#E9EDF0;
+  --ink-2:#AEB7BF;
+  --body:#C7D0D7;
+  --mut:#727C86;
+  --acc:#C6F24E;
+  --acc-soft:rgba(198,242,78,.10);
+  --amber:#E9A94A;
+  --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace;
+  --ar:"IBM Plex Sans Arabic",system-ui,-apple-system,sans-serif;
+  --w:1200px;
+  --head:60px;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--body);
+  font-family:var(--ar);font-size:16px;line-height:1.85;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:linear-gradient(to right,rgba(255,255,255,.022) 1px,transparent 1px);
+  background-size:12.5% 100%;
+}
+@media(max-width:760px){body::before{background-size:25% 100%}}
+img{max-width:100%}
+a{color:inherit}
+::selection{background:var(--acc);color:#08090B}
+:focus-visible{outline:1px solid var(--acc);outline-offset:3px}
+
+.wrap{max-width:var(--w);margin:0 auto;padding:0 26px;position:relative;z-index:1}
+@media(max-width:600px){.wrap{padding:0 18px}}
+
+/* ---------- mono micro-type ---------- */
+.mono,.kicker{font-family:var(--mono);text-transform:uppercase;letter-spacing:.16em}
+.kicker{font-size:10.5px;color:var(--mut);display:inline-flex;align-items:center;gap:10px}
+.kicker i{display:inline-block;width:22px;height:1px;background:var(--acc)}
+
+/* ---------- header ---------- */
+.site-head{
+  position:sticky;top:0;z-index:60;height:var(--head);
+  background:rgba(8,9,11,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.site-head .wrap{display:flex;align-items:center;justify-content:space-between;height:100%;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;flex:0 0 auto}
+.brand .mk{width:22px;height:22px;flex:0 0 auto}
+.brand b{display:block;font-size:16.5px;font-weight:600;color:var(--ink);line-height:1.1;letter-spacing:-.01em}
+.brand span{display:block;font-family:var(--mono);font-size:8.5px;letter-spacing:.2em;color:var(--mut);margin-top:3px}
+.nav{display:flex;align-items:center;height:100%;gap:2px}
+.nav a{
+  font-size:13.5px;color:var(--ink-2);text-decoration:none;height:100%;
+  display:inline-flex;align-items:center;padding:0 14px;border-bottom:1px solid transparent;
+  transition:color .15s,border-color .15s;
+}
+.nav a:hover{color:var(--ink);border-bottom-color:var(--line-2)}
+.nav a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--acc)}
+.nav a.ext{color:var(--mut)}
+.nav a.ext:hover{color:var(--acc)}
+.nav a.ext::after{content:"↗";font-family:var(--mono);font-size:11px;margin-inline-start:6px}
+@media(max-width:720px){
+  .nav a{padding:0 9px;font-size:12.5px}
+  .nav a.hide-s{display:none}
+}
+
+/* ---------- archive hero ---------- */
+.hero{padding:64px 0 0;border-bottom:1px solid var(--line);position:relative}
+.hero-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:48px;align-items:end}
+.hero h1{
+  font-size:clamp(46px,8.6vw,102px);font-weight:600;line-height:.94;letter-spacing:-.035em;
+  color:var(--ink);margin:20px 0 0;
+}
+.hero .lede{
+  font-size:clamp(16px,2vw,20px);font-weight:300;line-height:1.65;color:var(--ink-2);
+  margin:22px 0 0;max-width:36ch;
+}
+.hero-side{border-inline-start:1px solid var(--line);padding-inline-start:26px;padding-bottom:6px}
+.hero-side p{font-size:13.5px;line-height:1.85;color:var(--mut);margin:0}
+.hero-side .k{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--acc);margin-bottom:10px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:52px}
+.stat{padding:18px 0 20px;border-inline-end:1px solid var(--line)}
+.stat:last-child{border-inline-end:0}
+.stat b{display:block;font-family:var(--mono);font-size:26px;font-weight:400;color:var(--ink);line-height:1;letter-spacing:-.02em}
+.stat span{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--mut);margin-top:9px}
+@media(max-width:860px){
+  .hero{padding-top:44px}
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .hero-side{border-inline-start:0;border-top:1px solid var(--line);padding:20px 0 0}
+  .stats{grid-template-columns:1fr 1fr;margin-top:32px}
+  .stat:nth-child(2n){border-inline-end:0}
+  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+}
+
+/* ---------- toolbar ---------- */
+.toolbar{position:sticky;top:var(--head);z-index:50;background:rgba(8,9,11,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:14px 0 12px}
+.toolbar .top{display:flex;gap:14px;align-items:center}
+.search{
+  flex:1 1 auto;display:flex;align-items:center;gap:10px;height:46px;padding:0 14px;
+  border:1px solid var(--line-2);background:var(--bg-1);transition:border-color .15s;
+}
+.search:focus-within{border-color:var(--acc)}
+.search svg{flex:0 0 auto;opacity:.6}
+.search input{
+  flex:1 1 auto;background:none;border:0;outline:0;color:var(--ink);
+  font-family:var(--ar);font-size:15px;height:100%;
+}
+.search input::placeholder{color:var(--mut)}
+.search .clr{
+  font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--mut);
+  background:none;border:0;cursor:pointer;padding:4px;display:none;
+}
+.search .clr.on{display:block}
+.viewsw{display:flex;border:1px solid var(--line-2);height:46px;flex:0 0 auto}
+.viewsw button{
+  font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--mut);
+  background:none;border:0;padding:0 14px;cursor:pointer;text-transform:uppercase;
+}
+.viewsw button+button{border-inline-start:1px solid var(--line-2)}
+.viewsw button[aria-pressed="true"]{background:var(--acc);color:#08090B}
+.filters{display:flex;gap:22px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.fgroup{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.fgroup>label{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--mut);margin-inline-end:3px}
+.chip{
+  font-family:var(--ar);font-size:12.5px;line-height:1;color:var(--ink-2);
+  background:none;border:1px solid var(--line-2);padding:7px 11px;cursor:pointer;
+  transition:color .12s,border-color .12s,background .12s;
+}
+.chip:hover{color:var(--ink);border-color:var(--mut)}
+.chip[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#08090B;font-weight:500}
+@media(max-width:760px){
+  .filters{gap:12px;overflow-x:auto;padding-bottom:4px;flex-wrap:nowrap}
+  .fgroup{flex:0 0 auto}
+  .search input{font-size:14px}
+  .viewsw button{padding:0 10px}
+}
+
+/* ---------- results ---------- */
+.bar{display:flex;justify-content:space-between;align-items:baseline;padding:26px 0 14px}
+.bar .count{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--mut)}
+.bar .sort{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--mut)}
+.bar .sort button{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--mut);background:none;border:0;cursor:pointer;padding:0 2px}
+.bar .sort button[aria-pressed="true"]{color:var(--acc)}
+
+.list{border-top:1px solid var(--line)}
+.row{
+  display:grid;grid-template-columns:52px minmax(0,1fr) 150px minmax(0,220px) 18px;
+  gap:20px;align-items:center;padding:19px 8px 19px 0;border-bottom:1px solid var(--line);
+  text-decoration:none;position:relative;transition:background .15s;
+}
+.row::before{content:"";position:absolute;inset-inline-start:-26px;top:0;bottom:0;width:2px;background:transparent;transition:background .15s}
+.row:hover{background:var(--acc-soft)}
+.row:hover::before{background:var(--acc)}
+.row .idx{font-family:var(--mono);font-size:10.5px;color:var(--mut);letter-spacing:.08em}
+.row .nm{font-size:21px;font-weight:600;color:var(--ink);line-height:1.25;letter-spacing:-.01em}
+.row .nm em{font-style:normal;font-size:12px;font-weight:400;color:var(--mut);font-family:var(--mono);margin-inline-start:9px;letter-spacing:.04em}
+.row .dek{font-size:13px;color:var(--mut);margin-top:5px;line-height:1.65;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.row .yrs{font-family:var(--mono);font-size:11.5px;color:var(--ink-2);direction:ltr;text-align:right;letter-spacing:.02em}
+.row .tags{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tag{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--mut);border:1px solid var(--line-2);padding:3px 6px;white-space:nowrap}
+.row .go{font-family:var(--mono);font-size:13px;color:var(--mut)}
+.row:hover .go{color:var(--acc)}
+@media(max-width:860px){
+  .row{grid-template-columns:34px minmax(0,1fr);gap:10px 14px;padding:16px 0}
+  .row .yrs{grid-column:2;text-align:start;margin-top:2px}
+  .row .tags{grid-column:2;justify-content:flex-start}
+  .row .go{display:none}
+  .row .nm{font-size:18px}
+}
+
+/* timeline view */
+.tlv{display:none;border-top:1px solid var(--line)}
+.tlv.on{display:block}
+.list.off{display:none}
+.century{display:grid;grid-template-columns:120px 1fr;gap:24px;padding:26px 0;border-bottom:1px solid var(--line)}
+.century .c{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--acc);padding-top:5px}
+.century .c span{display:block;color:var(--mut);font-size:9.5px;margin-top:4px}
+.century .recs{display:grid;gap:10px}
+.rec{
+  display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:16px;align-items:baseline;
+  text-decoration:none;padding:12px 14px;border:1px solid var(--line);background:var(--bg-1);
+  transition:border-color .15s,background .15s;
+}
+.rec:hover{border-color:var(--acc);background:var(--acc-soft)}
+.rec .y{font-family:var(--mono);font-size:11px;color:var(--mut);direction:ltr;text-align:right}
+.rec .n{font-size:16.5px;color:var(--ink);font-weight:500}
+.rec .f{font-family:var(--mono);font-size:9.5px;color:var(--mut);letter-spacing:.08em}
+@media(max-width:760px){
+  .century{grid-template-columns:1fr;gap:10px;padding:20px 0}
+  .rec{grid-template-columns:1fr auto;gap:4px 12px}
+  .rec .y{grid-row:2;grid-column:1}
+  .rec .f{grid-row:2;grid-column:2;text-align:end}
+}
+.empty{padding:60px 0 80px;text-align:center;color:var(--mut);display:none}
+.empty.on{display:block}
+.empty b{display:block;color:var(--ink-2);font-size:17px;font-weight:500;margin-bottom:8px}
+.empty p{font-size:13.5px;margin:0}
+
+/* ---------- entry page ---------- */
+.crumbs{display:flex;gap:10px;align-items:center;padding:22px 0 0;font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--mut);flex-wrap:wrap}
+.crumbs a{color:var(--mut);text-decoration:none}
+.crumbs a:hover{color:var(--acc)}
+.crumbs i{opacity:.4;font-style:normal}
+
+.cover{padding:34px 0 0;border-bottom:1px solid var(--line)}
+.cover .recno{display:flex;align-items:center;gap:12px;margin-bottom:26px}
+.cover .recno b{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--acc)}
+.cover .recno span{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--mut)}
+.cover h1{
+  font-size:clamp(52px,10.5vw,124px);font-weight:600;line-height:.9;letter-spacing:-.04em;
+  color:var(--ink);margin:0;
+}
+.cover .latin{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.2em;color:var(--mut);
+  direction:ltr;margin:18px 0 0;
+}
+.cover .dek{font-size:clamp(17px,2.1vw,21px);font-weight:300;line-height:1.65;color:var(--ink-2);margin:20px 0 34px;max-width:44ch}
+.meta{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line)}
+.meta div{padding:16px 0 18px;border-inline-end:1px solid var(--line)}
+.meta div:last-child{border-inline-end:0}
+.meta dt{font-family:var(--mono);font-size:9px;letter-spacing:.14em;color:var(--mut);margin:0 0 8px}
+.meta dd{margin:0;font-size:14px;color:var(--ink);line-height:1.5}
+.meta dd small{display:block;font-size:11px;color:var(--mut);font-family:var(--mono);margin-top:3px;letter-spacing:.03em}
+@media(max-width:860px){
+  .meta{grid-template-columns:1fr 1fr}
+  .meta div:nth-child(2n){border-inline-end:0}
+  .meta div{border-bottom:1px solid var(--line)}
+  .meta div:nth-last-child(-n+1){border-bottom:0}
+}
+
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 226px;gap:64px;padding:44px 0 0;align-items:start}
+@media(max-width:980px){.layout{grid-template-columns:1fr;gap:0}}
+
+.toc-rail{position:sticky;top:calc(var(--head) + 26px);border-inline-start:1px solid var(--line);padding-inline-start:18px}
+.toc-rail .k{font-family:var(--mono);font-size:9.5px;letter-spacing:.16em;color:var(--mut);margin-bottom:14px}
+.toc-rail ol{list-style:none;margin:0;padding:0}
+.toc-rail li a{
+  display:flex;gap:9px;align-items:baseline;text-decoration:none;padding:5px 0;
+  font-size:12.5px;color:var(--mut);line-height:1.5;transition:color .12s;
+}
+.toc-rail li a:hover{color:var(--ink)}
+.toc-rail li a.on{color:var(--acc)}
+.toc-rail li a .n{font-family:var(--mono);font-size:9.5px;color:var(--line-2);flex:0 0 16px}
+.toc-rail li a.on .n{color:var(--acc)}
+@media(max-width:980px){.toc-rail{display:none}}
+
+.toc-m{display:none}
+@media(max-width:980px){
+  .toc-m{display:block;border:1px solid var(--line);background:var(--bg-1);margin:26px 0 0}
+  .toc-m summary{
+    cursor:pointer;padding:14px 16px;font-family:var(--mono);font-size:10px;letter-spacing:.14em;
+    color:var(--ink-2);list-style:none;display:flex;justify-content:space-between;align-items:center;
+  }
+  .toc-m summary::-webkit-details-marker{display:none}
+  .toc-m summary::after{content:"+";font-family:var(--mono);color:var(--acc)}
+  .toc-m[open] summary::after{content:"–"}
+  .toc-m ol{list-style:none;margin:0;padding:0 16px 14px}
+  .toc-m li a{display:flex;gap:10px;text-decoration:none;padding:7px 0;font-size:13.5px;color:var(--ink-2);border-top:1px solid var(--line)}
+  .toc-m li a .n{font-family:var(--mono);font-size:10px;color:var(--mut)}
+}
+
+/* prose */
+.prose{max-width:712px;min-width:0}
+.prose p{font-size:18.5px;line-height:1.95;color:var(--body);margin:0 0 22px}
+.prose p:last-child{margin-bottom:0}
+.prose b,.prose strong{color:var(--ink);font-weight:600}
+.prose a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line-2)}
+.prose a:hover{border-bottom-color:var(--acc);color:var(--acc)}
+.prose h2{
+  font-size:clamp(24px,3.2vw,31px);font-weight:600;color:var(--ink);line-height:1.3;letter-spacing:-.015em;
+  margin:68px 0 20px;padding-top:22px;border-top:1px solid var(--line);
+}
+.prose h2 .sec-num{
+  display:block;font-family:var(--mono);font-size:10.5px;font-weight:400;letter-spacing:.22em;
+  color:var(--acc);margin-bottom:12px;
+}
+.prose h3{font-size:19px;font-weight:600;color:var(--ink);margin:40px 0 14px;letter-spacing:-.01em}
+.prose ul,.prose ol{margin:0 0 22px;padding-inline-start:22px}
+.prose li{font-size:17.5px;line-height:1.9;margin-bottom:10px}
+.prose li::marker{color:var(--mut)}
+
+.lead{
+  font-size:20px;line-height:1.9;font-weight:300;color:#DDE4E9;
+  border-inline-start:2px solid var(--acc);padding-inline-start:22px;margin:0 0 42px;
+}
+
+/* equations */
+.eq{
+  font-family:var(--mono);font-size:14.5px;color:var(--ink);
+  background:var(--bg-1);border:1px solid var(--line);
+  padding:2px 8px;display:inline-block;direction:ltr;unicode-bidi:isolate;
+  line-height:1.9;white-space:nowrap;
+}
+.eq sup{font-size:.72em;vertical-align:super}
+
+/* quick facts */
+.quick{border:1px solid var(--line);background:var(--bg-1);padding:26px 28px;margin:0 0 46px}
+.quick h2{
+  margin:0 0 20px;padding:0;border:0;font-family:var(--mono);font-size:10.5px;
+  letter-spacing:.18em;color:var(--acc);font-weight:400;
+}
+.quick ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:18px 30px}
+.quick li{font-size:14px;line-height:1.75;color:var(--ink-2);margin:0}
+.quick li b{
+  display:block;font-size:11px;font-weight:500;color:var(--ink);letter-spacing:.02em;margin-bottom:6px;
+  font-family:var(--mono);
+}
+@media(max-width:700px){
+  .quick{padding:20px 20px}
+  .quick ul{grid-template-columns:1fr;gap:16px}
+}
+
+/* six forms */
+.forms{list-style:none;margin:26px 0 34px;padding:0;border-top:1px solid var(--line)}
+.forms li{
+  display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:16px;align-items:center;
+  padding:13px 0;border-bottom:1px solid var(--line);margin:0;
+}
+.forms .n{font-family:var(--mono);font-size:10.5px;color:var(--mut)}
+.forms .w{font-size:15px;color:var(--ink-2);line-height:1.6}
+.forms .m{justify-self:end}
+@media(max-width:620px){
+  .forms li{grid-template-columns:28px 1fr;row-gap:8px}
+  .forms .m{grid-column:2;justify-self:start}
+}
+
+/* definitions */
+.defn{border:1px solid var(--line);background:var(--bg-1);padding:20px 22px;margin:16px 0}
+.defn .term{display:flex;align-items:baseline;gap:12px;margin-bottom:10px}
+.defn .term b{font-size:16.5px;color:var(--ink)}
+.defn .term span{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--acc)}
+.defn p{margin:0;font-size:16px;line-height:1.9;color:var(--ink-2)}
+
+/* figures */
+.prose figure{margin:34px 0;border:1px solid var(--line);background:var(--bg-1);padding:12px}
+.prose figure img{display:block;width:100%;filter:grayscale(1) contrast(1.06) brightness(.9)}
+.prose figure.narrow{max-width:520px}
+figcaption{
+  font-size:12.5px;line-height:1.8;color:var(--mut);padding:12px 4px 2px;
+}
+figcaption b{color:var(--ink-2);font-weight:500}
+
+.plate{display:grid;grid-template-columns:280px minmax(0,1fr);gap:26px;align-items:start;
+  border:1px solid var(--line);background:var(--bg-1);padding:16px;margin:34px 0}
+.plate figure{margin:0;border:0;padding:0}
+.plate .text h3{margin:2px 0 12px}
+.plate .text p{font-size:15.5px;line-height:1.85;margin-bottom:12px}
+@media(max-width:700px){.plate{grid-template-columns:1fr;gap:16px}}
+
+/* the drawn proof */
+.fig-d{margin:34px 0}
+.fig-d figure{margin:0}
+.fig-m{display:none}
+@media(max-width:760px){.fig-d{display:none}.fig-m{display:block}}
+
+/* works table */
+.works{border:1px solid var(--line);margin:26px 0 40px}
+.wrow{
+  display:grid;grid-template-columns:1.05fr 96px minmax(0,1.6fr) 104px;gap:16px;
+  padding:15px 18px;border-bottom:1px solid var(--line);align-items:start;
+}
+.wrow:last-child{border-bottom:0}
+.wrow.h{
+  background:var(--bg-1);font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;
+  color:var(--mut);padding:11px 18px;
+}
+.wrow .t{font-size:15px;color:var(--ink);font-weight:500;line-height:1.55}
+.wrow .d{font-family:var(--mono);font-size:11.5px;color:var(--ink-2);direction:rtl;line-height:1.7}
+.wrow .c{font-size:13px;color:var(--mut);line-height:1.75}
+.state{
+  font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;padding:4px 6px;
+  border:1px solid var(--line-2);color:var(--ink-2);display:block;text-align:center;white-space:nowrap;
+}
+.state.keep{color:var(--acc);border-color:rgba(198,242,78,.42);background:rgba(198,242,78,.05)}
+.state.lost{color:var(--amber);border-color:rgba(233,169,74,.42);background:rgba(233,169,74,.05)}
+@media(max-width:760px){
+  .wrow{grid-template-columns:1fr auto;gap:6px 12px;padding:14px 14px}
+  .wrow.h{display:none}
+  .wrow .t{grid-column:1}
+  .wrow .d{grid-column:2;grid-row:1;text-align:end}
+  .wrow .c{grid-column:1/-1}
+  .wrow .state{grid-column:1/-1;justify-self:start;padding:3px 8px}
+}
+
+/* timeline */
+.tl{list-style:none;margin:24px 0 42px;padding:0;border-inline-start:1px solid var(--line-2)}
+.tl li{position:relative;display:grid;grid-template-columns:112px minmax(0,1fr);gap:22px;padding:13px 24px 13px 0;margin:0}
+.tl li::before{content:"";position:absolute;inset-inline-start:-3.5px;top:23px;width:7px;height:7px;background:var(--acc)}
+.tl li:first-child::before{background:var(--mut)}
+.tl .yr{font-family:var(--mono);font-size:12px;color:var(--ink);letter-spacing:.02em}
+.tl .ev{font-size:15px;line-height:1.8;color:var(--ink-2)}
+@media(max-width:620px){
+  .tl li{grid-template-columns:1fr;gap:4px;padding:12px 18px 12px 0}
+  .tl li::before{top:19px}
+}
+
+/* unknowns */
+.unk{border:1px dashed rgba(233,169,74,.4);background:rgba(233,169,74,.028);padding:26px 28px;margin:44px 0}
+.unk .k{font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--amber);display:block;margin-bottom:10px}
+.unk h2{margin:0 0 18px;padding:0;border:0;font-size:24px;color:var(--ink)}
+.unk ul{list-style:none;margin:0;padding:0}
+.unk li{position:relative;padding-inline-start:18px;font-size:15.5px;line-height:1.85;color:var(--ink-2);margin-bottom:12px}
+.unk li::before{content:"";position:absolute;inset-inline-start:0;top:12px;width:7px;height:1px;background:var(--amber)}
+.unk li:last-child{margin-bottom:0}
+@media(max-width:620px){.unk{padding:20px 18px}}
+
+/* sources */
+.srcs{list-style:none;margin:22px 0 0;padding:0;border-top:1px solid var(--line)}
+.srcs li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:16px;padding:17px 0;border-bottom:1px solid var(--line);margin:0}
+.srcs .i{font-family:var(--mono);font-size:10.5px;color:var(--acc);padding-top:3px}
+.srcs .n{font-size:15px;color:var(--ink);font-weight:500;line-height:1.5;direction:ltr;text-align:left;font-family:var(--mono);letter-spacing:.01em}
+.srcs .d{font-size:13.5px;color:var(--mut);line-height:1.8;margin-top:7px}
+.srcs .u{
+  display:inline-block;margin-top:9px;font-family:var(--mono);font-size:10.5px;color:var(--ink-2);
+  text-decoration:none;border-bottom:1px solid var(--line-2);direction:ltr;letter-spacing:.02em;
+  word-break:break-all;
+}
+.srcs .u:hover{color:var(--acc);border-bottom-color:var(--acc)}
+.note{font-size:13px;line-height:1.9;color:var(--mut);border-inline-start:1px solid var(--line-2);padding-inline-start:16px;margin:24px 0 0}
+
+/* author + pager + footer */
+.author{
+  display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;
+  border:1px solid var(--line);background:var(--bg-1);padding:24px 26px;margin:56px 0 0;
+}
+.author b{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--ink)}
+.author span{display:block;font-size:13px;color:var(--mut);margin-top:7px}
+.author .mark{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--mut);text-align:end}
+@media(max-width:620px){.author{grid-template-columns:1fr;gap:14px}.author .mark{text-align:start}}
+
+.pager{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:44px 0 0}
+.pager a{padding:22px 0;text-decoration:none;display:block}
+.pager a:last-child{text-align:end;border-inline-start:1px solid var(--line);padding-inline-start:22px}
+.pager .l{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--mut);display:block;margin-bottom:8px}
+.pager .t{font-size:17px;color:var(--ink)}
+.pager a:hover .t{color:var(--acc)}
+.pager .off{color:var(--line-2)}
+
+.site-foot{border-top:1px solid var(--line);margin-top:80px;padding:36px 0 54px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+.site-foot .brand b{font-size:15px}
+.site-foot p{font-size:12.5px;line-height:1.85;color:var(--mut);margin:14px 0 0;max-width:40ch}
+.site-foot h4{font-family:var(--mono);font-size:9.5px;letter-spacing:.16em;color:var(--mut);margin:0 0 12px;font-weight:400}
+.site-foot ul{list-style:none;margin:0;padding:0}
+.site-foot li{margin-bottom:8px}
+.site-foot li a{font-size:12.5px;color:var(--ink-2);text-decoration:none}
+.site-foot li a:hover{color:var(--acc)}
+.colophon{border-top:1px solid var(--line);margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;color:var(--mut)}
+@media(max-width:760px){.foot-grid{grid-template-columns:1fr;gap:26px}}
+
+/* progress bar */
+.prog{position:fixed;top:0;inset-inline-start:0;height:2px;background:var(--acc);width:0;z-index:70;transition:width .1s linear}
+
+/* ---------- cover plate band ---------- */
+[id]{scroll-margin-top:calc(var(--head) + 24px)}
+.cover-fig{display:grid;grid-template-columns:240px minmax(0,1fr);gap:34px;align-items:center;
+  border-top:1px solid var(--line);margin-top:40px;padding:28px 0 34px}
+.cover-fig svg{width:100%;height:auto;display:block;max-width:240px}
+.cover-fig p{font-size:13.5px;line-height:1.95;color:var(--mut);margin:14px 0 0;max-width:56ch}
+@media(max-width:760px){.cover-fig{grid-template-columns:1fr;gap:18px;padding:22px 0 26px}
+  .cover-fig svg{max-width:200px}}
+
+/* ---------- about / how it works ---------- */
+.about{display:grid;grid-template-columns:1.45fr .8fr;gap:56px;padding:64px 0 40px;
+  border-top:1px solid var(--line);margin-top:70px}
+.about h2{font-size:clamp(22px,3vw,30px);font-weight:600;color:var(--ink);margin:16px 0 18px;letter-spacing:-.015em}
+.about p{font-size:15.5px;line-height:1.95;color:var(--ink-2);margin:0 0 14px;max-width:58ch}
+.spec{border:1px solid var(--line);background:var(--bg-1);padding:4px 18px;align-self:start}
+.spec div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;
+  border-bottom:1px solid var(--line);font-family:var(--mono);font-size:10.5px;letter-spacing:.1em}
+.spec div:last-child{border-bottom:0}
+.spec span{color:var(--mut)}
+.spec b{color:var(--ink);font-weight:400;direction:ltr;text-align:end}
+@media(max-width:860px){.about{grid-template-columns:1fr;gap:28px;padding-top:44px;margin-top:44px}}
+
+/* hero side list + stat sublabels */
+.hero-side ul{list-style:none;margin:14px 0 0;padding:0}
+.hero-side li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;padding:9px 0;
+  border-top:1px solid var(--line);font-size:12.5px;line-height:1.7;color:var(--ink-2)}
+.hero-side li b{font-family:var(--mono);font-size:9px;font-weight:400;color:var(--acc);letter-spacing:.08em;padding-top:4px}
+.stat span{font-family:var(--ar);font-size:12px;color:var(--ink-2);letter-spacing:0;margin-top:8px}
+.stat em{display:block;font-style:normal;font-family:var(--mono);font-size:9px;letter-spacing:.14em;color:var(--mut);margin-top:4px}
+
+/* corrections */
+.cover .latin{direction:ltr;text-align:right}
+.cover-fig{display:flex;align-items:center;gap:34px}
+.cover-fig>div{flex:1 1 auto;min-width:0}
+.cover-fig>svg{flex:0 0 auto}
+@media(max-width:760px){.cover-fig{flex-direction:column;align-items:flex-start}}
+.quick h2{font-family:var(--ar);font-size:16px;font-weight:600;letter-spacing:0;color:var(--ink)}
+.quick h2 .k{display:block;font-family:var(--mono);font-size:9px;font-weight:400;letter-spacing:.18em;color:var(--mut);margin-bottom:8px}
+
+/* ---------- record data card ---------- */
+.rcard{border:1px solid var(--line);margin:0 0 44px;background:var(--bg-1)}
+.rcard-h{display:flex;justify-content:space-between;gap:16px;padding:11px 18px;
+  border-bottom:1px solid var(--line);font-family:var(--mono);font-size:9px;
+  letter-spacing:.16em;color:var(--mut)}
+.rcard-h span:first-child{color:var(--acc)}
+.rcard dl{display:grid;grid-template-columns:1fr 1fr;margin:0}
+.rcard dl>div{padding:13px 18px;border-bottom:1px solid var(--line);border-inline-end:1px solid var(--line)}
+.rcard dl>div:nth-child(2n){border-inline-end:0}
+.rcard dl>div:nth-last-child(-n+2){border-bottom:0}
+.rcard dt{font-family:var(--mono);font-size:8.5px;letter-spacing:.14em;color:var(--mut);margin:0 0 6px}
+.rcard dd{margin:0;font-size:13.5px;line-height:1.7;color:var(--ink)}
+.rcard dd small{display:block;font-family:var(--mono);font-size:10px;color:var(--mut);direction:ltr;text-align:right;margin-top:4px;letter-spacing:.02em}
+@media(max-width:680px){
+  .rcard dl{grid-template-columns:1fr}
+  .rcard dl>div{border-inline-end:0}
+  .rcard dl>div:nth-last-child(2){border-bottom:1px solid var(--line)}
+}
+
+/* narrow-viewport toolbar: never let the search row force a wider page */
+.search{min-width:0}
+.search input{min-width:0;width:100%}
+@media(max-width:560px){
+  .toolbar .top{flex-wrap:wrap;gap:8px}
+  .search{flex:1 1 100%}
+  .viewsw{width:100%;height:38px}
+  .viewsw button{flex:1 1 50%}
+}
+
+/* the search input must never contribute its intrinsic width to the page */
+.search{overflow:hidden}
+.search input{flex:1 1 0%;width:0;min-width:0}
+
+/* ==========================================================================
+   MOTION · STATES · THUMB  — the layer that makes it feel current
+   ========================================================================== */
+:root{
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --ease-out:cubic-bezier(.16,1,.3,1);
+  --fast:.16s; --med:.3s;
+}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+}
+
+/* fluid type that holds from 390 to 1440 */
+.hero h1{font-size:clamp(40px,9.2vw,102px);text-wrap:balance}
+.cover h1{font-size:clamp(46px,10.4vw,124px);text-wrap:balance}
+.hero .lede{font-size:clamp(15.5px,1.55vw,20px)}
+.cover .dek{font-size:clamp(16px,1.6vw,21px);text-wrap:pretty}
+.prose p{font-size:clamp(17px,1.32vw,18.5px);text-wrap:pretty}
+.prose h2{font-size:clamp(23px,2.5vw,31px);text-wrap:balance}
+.prose h3{font-size:clamp(17.5px,1.6vw,19px)}
+.about h2{font-size:clamp(21px,2.4vw,30px);text-wrap:balance}
+
+/* cross-document view transitions: archive <-> entry */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:vtOut .2s var(--ease) both}
+::view-transition-new(root){animation:vtIn .34s var(--ease-out) both}
+@keyframes vtOut{to{opacity:0;transform:translateY(-8px)}}
+@keyframes vtIn{from{opacity:0;transform:translateY(10px)}}
+.site-head{view-transition-name:head}
+::view-transition-old(head),::view-transition-new(head){animation:none}
+
+/* focus + hover, everywhere */
+a,button,input,summary{transition:color var(--fast) var(--ease),background-color var(--fast) var(--ease),border-color var(--fast) var(--ease),transform var(--fast) var(--ease),box-shadow var(--fast) var(--ease)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:0}
+.chip:hover{transform:translateY(-1px)}
+.chip:active{transform:translateY(0) scale(.98)}
+.row .go{transition:transform var(--fast) var(--ease),color var(--fast)}
+.row:hover .go{transform:translateX(-4px)}
+.rec:hover{transform:translateY(-1px)}
+.pager a:hover .t{transform:translateX(-3px);display:inline-block}
+.toc-rail li a.on{position:relative}
+.toc-rail li a.on::before{content:"";position:absolute;inset-inline-start:-19px;top:8px;bottom:8px;width:1px;background:var(--acc)}
+
+/* results that settle instead of snapping */
+.row{animation:rowIn .42s var(--ease-out) both;animation-delay:calc(var(--i,0)*36ms)}
+@keyframes rowIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+.rec{animation:rowIn .4s var(--ease-out) both;animation-delay:calc(var(--i,0)*30ms)}
+.century{animation:rowIn .45s var(--ease-out) both;animation-delay:calc(var(--i,0)*60ms)}
+
+/* sticky header that behaves */
+.site-head{transition:transform var(--med) var(--ease),box-shadow var(--med) var(--ease)}
+.site-head.stuck{box-shadow:0 1px 0 var(--line),0 12px 28px -18px rgba(0,0,0,.9)}
+.site-head.hide{transform:translateY(-100%)}
+@media(max-width:720px){.site-head.hide{transform:translateY(-100%)}}
+
+/* designed loading state */
+.skel{height:74px;border-bottom:1px solid var(--line);background:linear-gradient(100deg,transparent 20%,rgba(255,255,255,.035) 40%,transparent 60%);background-size:220% 100%;animation:shimmer 1.25s linear infinite}
+@keyframes shimmer{to{background-position:-220% 0}}
+@media(max-width:860px){.skel{height:96px}}
+
+/* timeline that scrolls with intent */
+@supports (animation-timeline:view()){
+  .tl li{animation:tlIn linear both;animation-timeline:view();animation-range:entry 4% cover 26%}
+  @keyframes tlIn{from{opacity:.22;transform:translateY(12px)}to{opacity:1;transform:none}}
+  .tl li::before{animation:dotIn linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
+  @keyframes dotIn{from{transform:scale(.4);opacity:.3}to{transform:scale(1);opacity:1}}
+  .prose figure{animation:figIn linear both;animation-timeline:view();animation-range:entry 0% cover 22%}
+  @keyframes figIn{from{opacity:.35;transform:scale(.985)}to{opacity:1;transform:none}}
+}
+
+/* thumb-first mobile */
+@media(max-width:560px){
+  .search{height:50px}
+  .chip{padding:10px 13px;font-size:13px}
+  .viewsw{height:44px}
+  .row{padding:18px 0}
+  .row .nm{font-size:19px}
+  .filters{gap:10px;scroll-snap-type:x proximity}
+  .fgroup{scroll-snap-align:start}
+  .toc-m summary{padding:16px 16px;min-height:48px}
+  .pager a{padding:20px 0}
+  .nav a{min-height:44px}
+  .tl li{padding:14px 20px 14px 0}
+  .unk,.quick{padding:20px 16px}
+  .rcard dl>div{padding:12px 14px}
+  .works .wrow{padding:14px 12px}
+  .state{padding:5px 9px}
+}
+@media(hover:none){
+  .row:hover{background:none}
+  .row:hover .go{transform:none}
+  .chip:hover{transform:none}
+}
+
+</style>
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg class="mk" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.4" y="1.4" width="21.2" height="21.2" fill="none" stroke="#252C34" stroke-width="1.2"/><rect x="8.4" y="8.4" width="7.2" height="7.2" fill="#C6F24E"/><path d="M1.4 1.4 L8.4 8.4 M22.6 1.4 L15.6 8.4 M1.4 22.6 L8.4 15.6 M22.6 22.6 L15.6 15.6" stroke="#252C34" stroke-width="1.2"/></svg>
+      <span><b>ثروة فكرية</b><span>INTELLECTUAL WEALTH</span></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">الأرشيف</a>
+      <a href="index.html#timeline" class="hide-s">الخط الزمني</a>
+      <a href="index.html#about" class="hide-s">عن المشروع</a>
+      <a href="https://www.youtube.com/@awwalsatr/videos" class="ext" target="_blank" rel="noopener">القناة</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <nav class="crumbs">
+    <a href="index.html">الأرشيف</a><i>/</i>
+    <a href="index.html">العصر العباسي</a><i>/</i>
+    <span>الخوارزمي</span>
+  </nav>
+
+<section class="cover">
+  <div class="wrap">
+    <div class="recno"><b>RECORD 001</b><span>العصر العباسي · c. 780 – 850</span></div>
+    <h1>الخوارزمي</h1>
+    <p class="latin">Muḥammad ibn Mūsā al-Khwārizmī</p>
+    <p class="dek">حياته، وكتبه واحدًا واحدًا، والمسألة التي صارت علمًا، والكتاب الذي صار اسمه كلمة في كل لغة.</p>
+    <dl class="meta">
+      <div><dt>BORN</dt><dd>نحو ٧٨٠<small>تقريبي</small></dd></div>
+      <div><dt>DIED</dt><dd>نحو ٨٥٠<small>تقريبي</small></dd></div>
+      <div><dt>ERA</dt><dd>العصر العباسي<small>القرن الثالث الهجري</small></dd></div>
+      <div><dt>FIELDS</dt><dd>الرياضيات · الفلك · الجغرافيا</dd></div>
+      <div><dt>READ</dt><dd>١٩ دقيقة<small>٤٠١٩ كلمة</small></dd></div>
+    </dl>
+  </div>
+  <div class="wrap">
+    <div class="cover-fig">
+      <svg viewBox="0 0 300 300" role="img" aria-label="مربع تحيط به أربعة مستطيلات، وزواياه الأربع ناقصة"><rect x="105" y="30" width="90" height="75" fill="rgba(198,242,78,0.05)" stroke="#39424D" stroke-width="1"/><rect x="105" y="195" width="90" height="75" fill="rgba(198,242,78,0.05)" stroke="#39424D" stroke-width="1"/><rect x="30" y="105" width="75" height="90" fill="rgba(198,242,78,0.05)" stroke="#39424D" stroke-width="1"/><rect x="195" y="105" width="75" height="90" fill="rgba(198,242,78,0.05)" stroke="#39424D" stroke-width="1"/><rect x="105" y="105" width="90" height="90" fill="rgba(198,242,78,0.20)" stroke="#C6F24E" stroke-width="1.2"/><rect x="30" y="30" width="75" height="75" fill="none" stroke="#C6F24E" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="3 5"/><rect x="195" y="30" width="75" height="75" fill="none" stroke="#C6F24E" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="3 5"/><rect x="30" y="195" width="75" height="75" fill="none" stroke="#C6F24E" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="3 5"/><rect x="195" y="195" width="75" height="75" fill="none" stroke="#C6F24E" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="3 5"/><text x="150" y="156" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="26" fill="#E9EDF0">س</text><text x="176" y="140" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#AEB7BF">2</text></svg>
+      <div>
+        <span class="kicker"><i></i> PLATE 01 · من كتاب الجبر</span>
+        <p>المربع وعشرة الجذور: أربعة مستطيلات حول المربع، وأربع زوايا ناقصة. الخط المتقطّع هو ما يضيفه الخوارزمي لتكتمل المساحة، فتصير ٦٤ وضلعها ٨.</p>
+      </div>
+    </div>
+  </div>
+</section>
+  <div class="layout">
+    <article class="prose">
+      <p class="lead">هذا ملف عن رجل لم يُكتب عنه في حياته سطر واحد، ثم صار اسمه مكتوبًا في كل هاتف. محمد بن موسى الخوارزمي، عالم من بغداد في القرن الثالث الهجري، كتب أول كتاب منظّم في الجبر، وأول شرح منهجي للأرقام الهندية، وجداول فلكية، وكتابًا في جغرافيا الأرض. لكن الذي بقي منه أكثر مما كتب: كلمتان في كل لغة، ومادة دراسية، وطريقة في التفكير لم تكن موجودة قبله.</p>
+      <div class="quick"><h2><span class="k">THE FILE IN SIX LINES</span>الملف في ست نقاط</h2><ul><li><b>من هو</b>أبو جعفر محمد بن موسى الخوارزمي، عالم رياضيات وفلك وجغرافيا، عمل في بيت الحكمة في بغداد زمن المأمون.</li><li><b>متى</b>وُلد نحو ٧٨٠ ميلادية وتوفي نحو ٨٥٠. كل التواريخ تقريبية، ولا نعرف يومًا واحدًا بيقين.</li><li><b>أهم كتاب</b>«المختصر في حساب الجبر والمقابلة»، نحو ٨٢٠، ومنه كلمة algebra.</li><li><b>الكتاب الثاني</b>كتاب الحساب بالأرقام الهندية، عربيَّه مفقود، ولاتينيَّه هو أصل كلمة algorithm.</li><li><b>عمله الآخر</b>«الزيج السند هند» في الفلك، و«صورة الأرض» في الجغرافيا بألفين وأربعمئة موقع تقريبًا.</li><li><b>أثره</b>فصل الجبر عن الحساب والهندسة كعلم قائم بذاته، وأدخل نظام الموضع العشري إلى العالم غربًا.</li></ul></div>
+      <section class="rcard" id="rcard">
+      <div class="rcard-h"><span>RECORD DATA</span><span>001 · العصر العباسي</span></div>
+      <dl>
+        <div><dt>الاسم الكامل</dt><dd>محمد بن موسى الخوارزمي<small>Muḥammad ibn Mūsā al-Khwārizmī</small></dd></div>
+        <div><dt>الميلاد</dt><dd>نحو ٧٨٠ — خوارزم، جنوب بحر الآرال (أوزبكستان وتركمانستان اليوم) — والنسبة إليها لا تثبت الولادة فيها</dd></div>
+        <div><dt>الوفاة</dt><dd>نحو ٨٥٠ — مكان الوفاة غير معروف</dd></div>
+        <div><dt>مكان العمل</dt><dd>بغداد · بيت الحكمة</dd></div>
+        <div><dt>التعليم والمؤسسة</dt><dd>بيت الحكمة في بغداد: ترجمة ورياضيات وفلك</dd></div>
+        <div><dt>الراعي</dt><dd>المأمون، الخليفة العباسي (٨١٣–٨٣٣) — أُهدي إليه كتابا الجبر والزيج</dd></div>
+        <div><dt>المجال الفرعي</dt><dd>الجبر · الحساب · الفلك الرياضي · الجغرافيا الرياضية · حساب المواريث</dd></div>
+        <div><dt>الإسهام في سطر</dt><dd>فصل الجبر عن الحساب والهندسة كعلم قائم بذاته، وأدخل نظام الأرقام العشري الموضعي إلى العالم غربًا.</dd></div>
+        <div><dt>الأعمال</dt><dd>٨ عملًا، منها ٣ باقٍ بالعربية</dd></div>
+        <div><dt>المصادر والصور</dt><dd>٩ مصدرًا · ٥ صور (ملكية عامة)</dd></div>
+      </dl>
+    </section>
+      
+  <h2 id="s1"><span class="sec-num">٠١</span>الاسم والزمن والمكان</h2>
+<p>اسمه الكامل كما تذكره المصادر: أبو جعفر محمد بن موسى الخوارزمي. «الخوارزمي» نسبة إلى خوارزم، الإقليم الذي كان جنوب بحر آرال، في أوزبكستان وتركمانستان اليوم. ومعنى النسبة أن عائلته من هناك، لا أنه وُلد فيها بالضرورة. المؤرخ الطبري يضيف إليه لقبين آخرين: «القطربلي»، نسبة إلى قُطربُّل، منطقة بين دجلة والفرات قريبة من بغداد، و«المجوسي»، أي من أصل زرادشتي.</p>
+
+  <p>هذان اللقبان فتحا بابًا للجدل. المستشرق جيرالد تومر قرأهما على أنهما يصفانه: رجل من أصل إيراني، أسرة جاءت من خوارزم ثم استوطنت قرب بغداد، وكان أجداده زرادشتيين ثم صار هو مسلمًا، ودليل إسلامه المقدمة الورعة التي كتبها لكتابه في الجبر. أما رشدي راشد فيرى أن عبارة الطبري مشوّهة في النسخ، وأنها في الأصل تذكر شخصين لا شخصًا واحدًا: «محمد بن موسى الخوارزمي» و«المجوسي القطربلي»، وأن حرف الواو سقط من نسخة قديمة. وحين يترتب على كلمة واحدة أصلُ رجل ومذهبه، فالأفضل أن نترك الباب مفتوحًا.</p>
+
+  <p>أما التاريخ فلا يفتح بابًا. لا نعرف سنة مولده ولا سنة وفاته، وما نستخدمه تقريب: وُلد نحو ٧٨٠، وتوفي نحو ٨٥٠. ما نعرفه بيقين هو نطاق عمله: بين ٨١٣ و٨٣٣، أي في حكم المأمون، وهو النطاق الذي أُهدي فيه كتاب الجبر إلى الخليفة، وكُتب فيه «صورة الأرض» سنة ٨٣٣. المصادر العربية القديمة نفسها لا تعطينا أكثر من ذلك: ابن النديم في «الفهرست» يذكر له ترجمة قصيرة وقائمة كتب، ولا يذكر تاريخًا.</p>
+
+  <p>وهناك احتمال آخر يزيد الصورة ضبابًا: الباحث دوغلاس دنلوب طرح أن الخوارزمي قد يكون هو نفسه محمد بن موسى بن شاكر، أكبر الإخوة الثلاثة «بني موسى» الذين كانوا زملاءه في بيت الحكمة. الفكرة لم تُثبت ولم تُنفَ، ومعظم الباحثين لا يتبعونها، لكنها تذكّرنا بأن رجلًا بهذا الأثر لم يصلنا عنه إلا ما وصل عن طريقه هو: كتبه.</p>
+
+  <h2 id="s2"><span class="sec-num">٠٢</span>بغداد وبيت الحكمة</h2>
+<p>بغداد في زمن الخوارزمي لم تكن مدينة عادية. بُنيت سنة ١٤٥ هجرية على شكل دائرة، وفي أقل من قرن صارت أكبر مركز للتجارة والترجمة في العالم. هارون الرشيد، الذي وُلد الخوارزمي في أول سنين حكمه تقريبًا، جلب إلى بلاطه الشعراء والأطباء والمترجمين، وكانت خزائنه تجمع المخطوطات من بيزنطة والهند وفارس.</p>
+
+  <p>بعد موت هارون سنة ٨٠٩ دخل ابناه الأمين والمأمون في حرب، وانتهت سنة ٨١٣ بمقتل الأمين وولاية المأمون. المأمون كان مختلفًا في شيء واحد مهم: لم يكتفِ بجمع الكتب، بل أنشأ مؤسسة لترجمتها ونسخها والبناء عليها، عُرفت باسم بيت الحكمة. وفي روايات المؤرخين أن المأمون أرسل من يشتري مخطوطات يونانية من القسطنطينية، وأنه أمر بإنشاء مرصدين لرصد حركة الكواكب.</p>
+
+  <p>في هذا البيت عمل الخوارزمي مع أخوين من أسرة بني موسى، وكانت مهمتهم ترجمة النصوص اليونانية ودراسة الرياضيات والفلك والهندسة، وكتابة أعمال جديدة فوقها. وإلى المأمون نفسه أهدى الخوارزمي كتابين على الأقل: كتاب الجبر، وكتابه في جداول الفلك. هذه ليست تفصيلة صغيرة: الإهداء يعني أن العمل كان ممولًا ومطلوبًا من أعلى سلطة في الدولة، وأن الرياضيات في بغداد لم تكن هواية أفراد بل مشروع دولة.</p>
+
+  <p>وكان للترجمة أثر عكسي أيضًا. الخوارزمي قرأ في بيت الحكمة ما ترجمه غيره: الهندسة اليونانية، والفلك الهندي والفارسي، والحساب الهندي. من هذا الخليط، ومعرفة محلية بأرقام الناس ومعاملاتهم، خرج كتابه في الجبر. ولذلك يصف مؤرخو الرياضيات عمله بأنه أول عمل «عربي» بالمعنى الدقيق: لم يكن ترجمة لكتاب قديم، بل بناء جديد بأدوات قديمة.</p>
+
+  <figure class="wide">
+    <img src="baghdad-map.jpg" alt="خريطة بغداد المدورة في العصر العباسي" loading="lazy">
+    <figcaption><b>بغداد في القرن الثالث الهجري.</b> المدينة المدورة في الوسط، وحولها الأرباض والقنوات ونهر دجلة. الخوارزمي عمل في هذه المدينة في زمن المأمون. المصدر: ويكيميديا كومنز، ملكية عامة.</figcaption>
+  </figure>
+
+  <h2 id="s3"><span class="sec-num">٠٣</span>الورق: الشرط الذي لا يُرى</h2>
+<p>لا يُذكر بيت الحكمة عادة دون الورق، ولا بد من الحذر هنا. الرواية المشهورة تقول إن صناعة الورق وصلت إلى العالم الإسلامي بعد معركة نهر طلاس سنة ١٥١ هجرية (٧٥١ ميلادية)، حين أُسر صينيون من بينهم صنّاع ورق، وأن أول مصنع ورق في بغداد أُسس بعد ذلك بسنوات. هذه الرواية يذكرها مؤرخون متأخرون، ولا يوجد لها سند معاصر للمعركة نفسها، فالأصح أن تُقرأ كحكاية عن انتشار الصنعة لا كخبر موثّق عن أسرى.</p>
+
+  <p>لكن النتيجة نفسها لا يختلف عليها أحد: في القرن الثالث الهجري كان الورق في بغداد سلعة متاحة، وكانت فيه دكاكين الورّاقين الذين ينسخون ويبيعون. والورق غيّر شيئًا محددًا في تاريخ العلم: جعل النسخ أرخص من الرَّق، وجعل الكتاب الواحد قابلًا لأن يكون له عدة نسخ في عدة مدن. علم بلا ورق يحتاج ذاكرة استثنائية، وعلم بورق يحتاج مكتبة. بيت الحكمة كان ممكنًا لأن الورق كان ممكنًا.</p>
+
+  <p>وهذه أيضًا ليست تفصيلة خلفية: عندما ننظر إلى ما بقي من كتب الخوارزمي نجد أن كتاب الجبر وصلنا في نسخة عربية واحدة، والباقي وصل مترجمًا. الكتاب الذي كُتب مرة واحدة وانتشر في نسخ كثيرة هو الذي يعيش بعد صاحبه بألف سنة. والكتب التي لم تُنسخ ماتت.</p>
+
+  <h2 id="s4"><span class="sec-num">٠٤</span>الجبر والمقابلة: الكتاب</h2>
+<p>عنوانه الكامل: «الكتاب المختصر في حساب الجبر والمقابلة». كلمة «مختصر» هنا لا تعني قصيرًا، بل جامعًا لِما يحتاجه القارئ، وهي الكلمة التي استخدمها المؤلفون العرب للكتاب الذي يُغني عن غيره. الكتاب مكتوب بالعربية، ومقسوم إلى قسمين كبيرين: قسم في نظرية المعادلات، وقسم في حساب المواريث والوصايا. وهذا التقسيم نفسه هو أطروحة الكتاب: الرياضيات ليست تأملًا في الأعداد، بل أداة لحل مشكلات الناس، أولها أن يموت رجل ويُقسَّم ماله.</p>
+
+  <p>في مقدمة الكتاب يشرح الخوارزمي لماذا كتبه. يقول، بترجمة عن ترجمة روزن الإنجليزية، إنه أراد أن يضع ما هو «أيسر وأنفع في الحساب، مما يحتاج إليه الناس دائمًا في المواريث والوصايا والقسمة والدعاوى والتجارة، وفي كل معاملاتهم، وفي مساحة الأراضي وحفر القنوات والحساب الهندسي». لاحظ أن القائمة كلها أعمال يومية، وأن الجبر لم يُكتب ليكون علمًا مجردًا في البداية، بل ليحلّ مسائل لها ثمن.</p>
+
+  <p>وقبل أن يبدأ، يشرح الأعداد شرحًا يبدو لنا بديهيًا: كل عدد مركّب من آحاد، وكل عدد يقبل القسمة إلى آحاد، والأعداد تتدرج من واحد إلى عشرة، ثم تتكرر العشرة اثنتين وثلاثًا حتى المئة، ثم المئة كذلك حتى الألف. هذه الفقرة قد تبدو زائدة عن الحاجة، لكنها كانت ضرورية: لبناء حساب على الأعداد تحتاج أولًا أن تقول ما هو العدد.</p>
+
+  <p>ثم يعرّف أدواته بثلاث كلمات: <b>الجذر</b> وهو المجهول (س في لغتنا)، و<b>المال</b> وهو مربع الجذر (<span class="eq" dir="ltr"><bdi>س</bdi><sup>2</sup></span>)، و<b>العدد</b> وهو الثابت. وكل معادلة عنده، أيا كان شكلها، تُردّ إلى واحدة من ست صور فقط، لأن الأعداد السالبة لم تكن في متناوله، فكان لا بد أن يفصل حالات المعادلة بحسب موضع المجهول من الطرفين:</p>
+
+  <ul class="forms">
+    <li><span class="n">١</span><span class="w">أموال تساوي جذورًا</span><span class="m"><span class="eq" dir="ltr"><bdi>س</bdi><sup>2</sup> = <bdi>٦</bdi><bdi>س</bdi></span></span></li>
+    <li><span class="n">٢</span><span class="w">أموال تساوي عددًا</span><span class="m"><span class="eq" dir="ltr"><bdi>س</bdi><sup>2</sup> = <bdi>٩</bdi></span></span></li>
+    <li><span class="n">٣</span><span class="w">جذور تساوي عددًا</span><span class="m"><span class="eq" dir="ltr"><bdi>٦</bdi><bdi>س</bdi> = <bdi>٢٤</bdi></span></span></li>
+    <li><span class="n">٤</span><span class="w">أموال وجذور تساوي عددًا</span><span class="m"><span class="eq" dir="ltr"><bdi>س</bdi><sup>2</sup> + <bdi>١٠</bdi><bdi>س</bdi> = <bdi>٣٩</bdi></span></span></li>
+    <li><span class="n">٥</span><span class="w">أموال وعدد تساوي جذورًا</span><span class="m"><span class="eq" dir="ltr"><bdi>س</bdi><sup>2</sup> + <bdi>٢١</bdi> = <bdi>١٠</bdi><bdi>س</bdi></span></span></li>
+    <li><span class="n">٦</span><span class="w">جذور وعدد تساوي أموالًا</span><span class="m"><span class="eq" dir="ltr"><bdi>٣</bdi><bdi>س</bdi> + <bdi>٤</bdi> = <bdi>س</bdi><sup>2</sup></span></span></li>
+  </ul>
+
+  <p>ولردّ أي معادلة إلى إحدى هذه الصور، يستخدم عمليتين أعطى الكتاب اسمه منهما:</p>
+
+  <div class="defn">
+    <div class="term"><b>الجبر</b><span>al-jabr</span></div>
+    <p>«الإتمام» أو «الإصلاح»: إزالة الحد الناقص من المعادلة بإضافته إلى الطرفين. مثال من كتابه: <span class="eq" dir="ltr"><bdi>س</bdi><sup>2</sup> = <bdi>٤٠</bdi><bdi>س</bdi> − <bdi>٤</bdi><bdi>س</bdi><sup>2</sup></span> تصبح <span class="eq" dir="ltr"><bdi>٥</bdi><bdi>س</bdi><sup>2</sup> = <bdi>٤٠</bdi><bdi>س</bdi></span>. الحد السالب انتقل، فاكتملت المعادلة.</p>
+  </div>
+
+  <div class="defn">
+    <div class="term"><b>المقابلة</b><span>al-muqābala</span></div>
+    <p>«الموازنة»: إسقاط الحدود المتشابهة من الطرفين. مثال: <span class="eq" dir="ltr"><bdi>٥٠</bdi> + <bdi>٣</bdi><bdi>س</bdi> + <bdi>س</bdi><sup>2</sup> = <bdi>٢٩</bdi> + <bdi>١٠</bdi><bdi>س</bdi></span> تصبح بعد مقابلتين <span class="eq" dir="ltr"><bdi>٢١</bdi> + <bdi>س</bdi><sup>2</sup> = <bdi>٧</bdi><bdi>س</bdi></span>؛ مرة للأعداد ومرة للجذور.</p>
+  </div>
+
+  <p>هاتان العمليتان هما جوهر ما نسميه اليوم «حل المعادلة»: نقل الحدود وتجميعها. ومع أن الصياغة شفهية بالكامل، بلا رموز ولا أقواس ولا علامة يساوي، فإن البنية هي بنية الجبر التي ندرّسها: معادلة، ثم تبسيط، ثم حل، ثم تحقق.</p>
+
+  <p>وبعد الصور الست يشرح الخوارزمي طريقة حل كل صورة، ويعطي لكل حل برهانًا هندسيًا. وفي القسم الثاني من الكتاب يطبّق ذلك على مسائل المواريث: كيف يُحسب نصيب الزوجة أو الأم أو الابن عندما تكون الوصية مجهولة، أو الدين غير محدد، أو الورثة أنفسهم فيهم من يرث بحجب غيره. هنا يظهر سبب حاجته للجبر أصلًا: مسائل المواريث تولّد معادلات بكسور ومجهولات لا تُحلّ بالحساب العادي خطوة بخطوة.</p>
+
+  <p>ثم ينتقل إلى حساب المساحات والأحجام: الدائرة، والكرة، والمخروط، والهرم. هذا القسم أقرب إلى كتب الحساب الهندية والعبرية منه إلى الهندسة اليونانية، وهو موضع اختلاف بين المؤرخين في مدى اطلاعه على «أصول» أقليدس. ثم يُغلق الكتاب بفصل في الوصايا.</p>
+
+  <p>وما يميّز الكتاب ليس أنه حلّ معادلات من الدرجة الثانية، فهذه حُلّت قبله في بابل والهند واليونان. ما يميّزه أنه رتّبها: جعل المعادلة نفسها موضوعًا للدراسة، لا وسيلة لحل مسألة بعينها، وحدّد صورها الممكنة كلها، وأعطى لكل صورة طريقة عامة. هذا التحويل، من «مسائل تُحلّ» إلى «علم يُدرَّس»، هو الذي جعل المؤرخين يسمّونه أول كتاب جبر.</p>
+
+  <h2 id="s5"><span class="sec-num">٠٥</span>مسألة واحدة، بالرسم</h2>
+<p>خُذ المثال الذي بنى عليه الكتاب أشهر براهينه: مال وجذور تساوي عددًا. «مال وعشرة جذور يساوي تسعة وثلاثين»: <span class="eq" dir="ltr"><bdi>س</bdi><sup>2</sup> + <bdi>١٠</bdi><bdi>س</bdi> = <bdi>٣٩</bdi></span>. الحل الذي يعطيه الخوارزمي بالكلام: خُذ نصف الجذور، وهو خمسة، واضربها في نفسها، تصير خمسة وعشرين، أضفها إلى التسعة والثلاثين تصير أربعة وستين، خُذ جذرها وهو ثمانية، اطرح منه نصف الجذور خمسة، يبقى ثلاثة، وهو الجذر، والمال تسعة.</p>
+
+  <p>ثم يرسم. المربع الأول هو المال، ضلعه س. ولإضافة عشرة جذور إليه نقسم العشرة على أربعة، ونضيف حول المربع أربعة مستطيلات عرض كل واحد اثنان ونصف وطول س، فتصير مساحتها مجتمعة عشرة في س. الشكل الناتج مربع ناقص أربع زوايا. نُكمل الزوايا بأربعة مربعات صغيرة، مساحة كل واحد ستة وربع، فتكون المساحة الكاملة أربعة وستين، وضلعها ثمانية. وضلع المربع الكبير هو س زائد اثنين ونصف من كل جهة، أي س + ٥ = ٨، فس = ٣.</p>
+
+  <div class="fig-d"><figure><svg viewBox="0 0 852 350" role="img" style="direction:rtl" aria-label="ثلاث خطوات لبناء المربع الكامل: المربع، ثم أربعة مستطيلات، ثم أربعة مربعات صغيرة"><rect x="643" y="83" width="90" height="90" fill="rgba(198,242,78,0.16)" stroke="#C6F24E" stroke-width="1" stroke-opacity="0.9"/><text x="688" y="138" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="24" fill="#E9EDF0">س</text><text x="664" y="120" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#E9EDF0">2</text><text x="688" y="314" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="12.5" fill="#727C86">١. المربع وحده</text><rect x="359" y="83" width="90" height="90" fill="rgba(198,242,78,0.16)" stroke="#C6F24E" stroke-width="1" stroke-opacity="0.9"/><rect x="359" y="8" width="90" height="75" fill="rgba(255,255,255,0.025)" stroke="#2E3742" stroke-width="1" stroke-opacity="1"/><rect x="359" y="173" width="90" height="75" fill="rgba(255,255,255,0.025)" stroke="#2E3742" stroke-width="1" stroke-opacity="1"/><rect x="284" y="83" width="75" height="90" fill="rgba(255,255,255,0.025)" stroke="#2E3742" stroke-width="1" stroke-opacity="1"/><rect x="449" y="83" width="75" height="90" fill="rgba(255,255,255,0.025)" stroke="#2E3742" stroke-width="1" stroke-opacity="1"/><text x="404" y="56" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#727C86">10س</text><text x="404" y="138" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="24" fill="#E9EDF0">س</text><text x="380" y="120" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#E9EDF0">2</text><text x="404" y="314" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="12.5" fill="#727C86">٢. نضيف عشرة جذور</text><rect x="75" y="83" width="90" height="90" fill="rgba(198,242,78,0.16)" stroke="#C6F24E" stroke-width="1" stroke-opacity="0.9"/><rect x="75" y="8" width="90" height="75" fill="rgba(255,255,255,0.025)" stroke="#2E3742" stroke-width="1" stroke-opacity="1"/><rect x="75" y="173" width="90" height="75" fill="rgba(255,255,255,0.025)" stroke="#2E3742" stroke-width="1" stroke-opacity="1"/><rect x="0" y="83" width="75" height="90" fill="rgba(255,255,255,0.025)" stroke="#2E3742" stroke-width="1" stroke-opacity="1"/><rect x="165" y="83" width="75" height="90" fill="rgba(255,255,255,0.025)" stroke="#2E3742" stroke-width="1" stroke-opacity="1"/><rect x="0" y="8" width="75" height="75" fill="rgba(198,242,78,0.10)" stroke="#C6F24E" stroke-width="1" stroke-opacity="0.6"/><text x="37" y="51" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#727C86">6.25</text><rect x="165" y="8" width="75" height="75" fill="rgba(198,242,78,0.10)" stroke="#C6F24E" stroke-width="1" stroke-opacity="0.6"/><text x="202" y="51" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#727C86">6.25</text><rect x="0" y="173" width="75" height="75" fill="rgba(198,242,78,0.10)" stroke="#C6F24E" stroke-width="1" stroke-opacity="0.6"/><text x="37" y="216" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#727C86">6.25</text><rect x="165" y="173" width="75" height="75" fill="rgba(198,242,78,0.10)" stroke="#C6F24E" stroke-width="1" stroke-opacity="0.6"/><text x="202" y="216" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#727C86">6.25</text><line x1="0" y1="262" x2="240" y2="262" stroke="#2E3742" stroke-width="1"/><line x1="0" y1="255" x2="0" y2="269" stroke="#2E3742" stroke-width="1"/><line x1="240" y1="255" x2="240" y2="269" stroke="#2E3742" stroke-width="1"/><text x="120" y="290" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#C6F24E">8</text><text x="120" y="138" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="24" fill="#E9EDF0">س</text><text x="96" y="120" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#E9EDF0">2</text><text x="120" y="330" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="12.5" fill="#727C86">٣. نُكمل المربع</text></svg><figcaption>ثلاث خطوات لبناء المربع الكامل، كما يصفها الخوارزمي بالكلام ثم يرسمها.</figcaption></figure></div><div class="fig-m"><figure><svg viewBox="0 0 300 1010" role="img" style="direction:rtl" aria-label="ثلاث خطوات لبناء المربع الكامل: المربع، ثم أربعة مستطيلات، ثم أربعة مربعات صغيرة"><rect x="105" y="87" width="90" height="90" fill="rgba(198,242,78,0.16)" stroke="#C6F24E" stroke-width="1" stroke-opacity="0.9"/><text x="150" y="142" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="24" fill="#E9EDF0">س</text><text x="126" y="124" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#E9EDF0">2</text><text x="150" y="318" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="12.5" fill="#727C86">١. المربع وحده</text><rect x="105" y="423" width="90" height="90" fill="rgba(198,242,78,0.16)" stroke="#C6F24E" stroke-width="1" stroke-opacity="0.9"/><rect x="105" y="348" width="90" height="75" fill="rgba(255,255,255,0.025)" stroke="#2E3742" stroke-width="1" stroke-opacity="1"/><rect x="105" y="513" width="90" height="75" fill="rgba(255,255,255,0.025)" stroke="#2E3742" stroke-width="1" stroke-opacity="1"/><rect x="30" y="423" width="75" height="90" fill="rgba(255,255,255,0.025)" stroke="#2E3742" stroke-width="1" stroke-opacity="1"/><rect x="195" y="423" width="75" height="90" fill="rgba(255,255,255,0.025)" stroke="#2E3742" stroke-width="1" stroke-opacity="1"/><text x="150" y="396" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#727C86">10س</text><text x="150" y="478" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="24" fill="#E9EDF0">س</text><text x="126" y="460" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#E9EDF0">2</text><text x="150" y="654" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="12.5" fill="#727C86">٢. نضيف عشرة جذور</text><rect x="105" y="759" width="90" height="90" fill="rgba(198,242,78,0.16)" stroke="#C6F24E" stroke-width="1" stroke-opacity="0.9"/><rect x="105" y="684" width="90" height="75" fill="rgba(255,255,255,0.025)" stroke="#2E3742" stroke-width="1" stroke-opacity="1"/><rect x="105" y="849" width="90" height="75" fill="rgba(255,255,255,0.025)" stroke="#2E3742" stroke-width="1" stroke-opacity="1"/><rect x="30" y="759" width="75" height="90" fill="rgba(255,255,255,0.025)" stroke="#2E3742" stroke-width="1" stroke-opacity="1"/><rect x="195" y="759" width="75" height="90" fill="rgba(255,255,255,0.025)" stroke="#2E3742" stroke-width="1" stroke-opacity="1"/><rect x="30" y="684" width="75" height="75" fill="rgba(198,242,78,0.10)" stroke="#C6F24E" stroke-width="1" stroke-opacity="0.6"/><text x="67" y="727" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#727C86">6.25</text><rect x="195" y="684" width="75" height="75" fill="rgba(198,242,78,0.10)" stroke="#C6F24E" stroke-width="1" stroke-opacity="0.6"/><text x="232" y="727" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#727C86">6.25</text><rect x="30" y="849" width="75" height="75" fill="rgba(198,242,78,0.10)" stroke="#C6F24E" stroke-width="1" stroke-opacity="0.6"/><text x="67" y="892" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#727C86">6.25</text><rect x="195" y="849" width="75" height="75" fill="rgba(198,242,78,0.10)" stroke="#C6F24E" stroke-width="1" stroke-opacity="0.6"/><text x="232" y="892" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#727C86">6.25</text><line x1="30" y1="938" x2="270" y2="938" stroke="#2E3742" stroke-width="1"/><line x1="30" y1="931" x2="30" y2="945" stroke="#2E3742" stroke-width="1"/><line x1="270" y1="931" x2="270" y2="945" stroke="#2E3742" stroke-width="1"/><text x="150" y="966" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#C6F24E">8</text><text x="150" y="814" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="24" fill="#E9EDF0">س</text><text x="126" y="796" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#E9EDF0">2</text><text x="150" y="1006" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="12.5" fill="#727C86">٣. نُكمل المربع</text></svg><figcaption>ثلاث خطوات لبناء المربع الكامل.</figcaption></figure></div>
+
+  <p>هذا البرهان هو الجواب على سؤال قديم: هل كان الخوارزمي يعرف «أصول» أقليدس؟ الشكل نفسه موجود في الكتاب الثاني من الأصول، لكن الخوارزمي لا يستخدم تعريفات ولا مسلّمات ولا طريقة أقليدس في البرهان، بل يرسم ويقيس. من الباحثين من رأى في ذلك دليلًا على اطلاع غير مباشر، ومنهم من قال إن هندسته أقرب إلى التقليد العبري في «مشنات هاميدوت»، ومنهم من قال إنه لا يعرف أقليدس أصلًا. المسألة لم تُحسم، وهي مسألة مهمة: إن كان قد قرأ الأصول فالبرهان استعارة، وإن لم يقرأها فهو اكتشاف.</p>
+
+  <div class="plate wide">
+    <figure>
+      <img src="al-jabr-title.jpg" alt="صفحة العنوان في مخطوطة الجبر والمقابلة" loading="lazy">
+      <figcaption>صفحة العنوان في مخطوطة «الجبر والمقابلة». ملكية عامة، ويكيميديا كومنز.</figcaption>
+    </figure>
+    <div class="text">
+      <h3>اسم الكتاب على المخطوطة</h3>
+      <p>النسخة العربية الوحيدة الباقية من كتاب الجبر محفوظة في مكتبة بودليان بأكسفورد، ونُشرت لأول مرة بترجمة إنجليزية كاملة سنة ١٨٣١ على يد فريدريك روزن، ومعه النص العربي. وعلى هذه النسخة بنى كل من جاء بعده تقريبًا، ومنها أخذنا المسائل والبراهين في هذا الملف.</p>
+      <p>وفي ٢٠٠٩ صدرت طبعة نقدية جديدة بتحرير رشدي راشد، أعادت قراءة النص ومقارنته بالنسخ والاقتباسات، وهي المرجع الأكاديمي اليوم لمن يريد العمل على الأصل لا على الترجمة.</p>
+    </div>
+  </div>
+
+  <h2 id="s6"><span class="sec-num">٠٦</span>الحساب بالهندي: الكتاب المفقود</h2>
+<p>الكتاب الثاني أهم من الأول في تاريخ الحضارة، وأقل منه حظًا في الوصول. كتب الخوارزمي كتابًا في الحساب بالأرقام الهندية، يشرح فيه النظام الذي نستخدمه اليوم: تسعة أرقام وصفر، وكل رقم له قيمة بحسب موضعه، والعمليات الأربع تُنفَّذ على هذا الأساس. هذا الكتاب هو الذي عرّف العالم الإسلامي ثم أوروبا بالنظام الذي جعل الحساب ممكنًا على الورق.</p>
+
+  <p>لكن النص العربي لم يصل. ما وصل هو ترجمة لاتينية، والترجمة نفسها تغيّرت عن الأصل: عنوانها «Algoritmi de numero Indorum»، أي «الخوارزمي في الحساب الهندي»، وهي معروفة من مخطوط في مكتبة جامعة كامبريدج يبدأ بعبارة «Dixit algorizmi»، أي «قال الخوارزمي». الباحثون اليوم لا يعدّونها ترجمة حرفية، بل إحدى صيغ عدة كُتبت في أوروبا في القرن الثاني عشر اعتمادًا على كتابه، حتى إن عنوان الأصل العربي نفسه غير معروف على وجه اليقين.</p>
+
+  <figure class="wide narrow">
+    <img src="dixit-page.jpg" alt="صفحة من مخطوطة Dixit algorizmi" loading="lazy">
+    <figcaption><b>«Dixit algorizmi».</b> أول كلمات الصيغة اللاتينية لكتاب الخوارزمي في الحساب: «قال الخوارزمي». من هذه الكلمة، محرّفة عبر اللاتينية، جاءت كلمة algorithm. ملكية عامة، ويكيميديا كومنز.</figcaption>
+  </figure>
+
+  <p>ونعرف من مضمون الكتاب أنه كان يشرح الحساب على «التخت»: لوح مغطى بغبار ناعم أو رمل، يُكتب عليه بالقلم فيُمسح بسهولة. هذا التفصيل يفسّر لماذا لم يعمّر النظام فورًا: الحساب على الغبار يحتاج يدًا ماهرة، ولا يترك أثرًا. وبعد قرن ونصف تقريبًا جاء أبو الحسن الأقلیدسي فشرح طريقة تُكتب بها الأرقام على الورق مباشرة، فصارت الحسابات قابلة للحفظ والتفتيش والتصحيح.</p>
+
+  <p>وفي هذا الكتاب تحديدًا يظهر الصفر كعلامة موضع، أي كرقم يُملأ به الفراغ في المرتبة الفارغة. الفكرة نفسها هندية، لكن الشرح المنهجي الذي جعلها قابلة للتعليم هو ما فعله الخوارزمي، وهو ما يجعل المؤرخين يصفون كتابه بأنه أول عرض منهجي لنظام الموضع العشري في العالم الغربي.</p>
+
+  <p>والدليل على أثره ليس النص بل عدد ما بُني عليه: أربع صيغ لاتينية على الأقل باقية، تُنسب إحداها إلى أديلارد الباثي الذي ترجم الجداول الفلكية سنة ١١٢٦، وواحدة أخرى تُعرف بـ«Liber Pulveris»، أي «كتاب الغبار»، وهو اسم التخت نفسه. أي أن كتابًا مفقودًا بالعربية أنتج أربعة كتب لاتينية، ومنها دخلت الأرقام إلى أوروبا.</p>
+
+  <h2 id="s7"><span class="sec-num">٠٧</span>الزيج: السماء في جداول</h2>
+<p>الكتاب الثالث بالحجم هو «الزيج السند هند»: زيج، أي مجموعة جداول فلكية، والسند هند تحريف لكلمة «سيدهانتا» السنسكريتية، أي كتاب الفلك. عمل الخوارزمي فيه أنثروبولوجيًا كان مختلفًا عن عمله في الجبر: هنا لم يبتكر موضوعًا، بل نقل وامتلك. الأساس هندي، وأكثر القيم التي بنى عليها جداوله جاءت من فلكيي الهند، وبخاصة «البراهما سيدهانتا» لبراهماجوبتا، لكن الشكل والتنظيم والنطاق صاروا عربيين.</p>
+
+  <p>الكتاب في نحو سبعة وثلاثين بابًا ومئة وستة عشر جدولًا: تقاويم، وحساب مواضع الشمس والقمر والكواكب الخمسة المعروفة، وجداول الجيوب (الساين) والظلال، وحساب المثلثات الكروي، وجداول التنجيم، وحساب الكسوف والخسوف، والاختلاف المنظر، ورؤية الهلال. ومن هذه الجداول اشتُقت أمور عملية بحتة: أوقات الصلاة، واتجاه القبلة، والتقويم.</p>
+
+  <p>وهنا تفصيلة دقيقة تشرح مكانته: جداول الزيج التي جاءت بعده، من المشرق إلى الأندلس، بُنيت على شكله هو. النص العربي مفقود، لكن نسخة منقّحة عملهَا الفلكي الأندلسي مسلمة المجريطي نحو سنة ١٠٠٠ وصلت، وتُرجمت إلى اللاتينية في ٢٦ يناير ١١٢٦ — والتاريخ محفوظ في المخطوط نفسه — ويُرجَّح أن المترجم هو أديلارد الباثي. ومن نسخ هذه الترجمة أربع محفوظة في شارتر وباريس ومدريد وأكسفورد.</p>
+
+  <p>ولم تكن الجداول مجرد اختصار للحساب. كانت أداة تحوّل علم الفلك من نقل نصوص إلى تنبؤ قابل للاختبار: إذا كانت الجداول تخطئ في موضع كوكب، فالمشكلة في النموذج لا في النص. هذا الانتقال، من النص إلى الجدول، هو ما يجعل تاريخ الفلك الإسلامي مختلفًا عن سابقه.</p>
+
+  <h2 id="s8"><span class="sec-num">٠٨</span>صورة الأرض</h2>
+<p>«صورة الأرض» كتاب جغرافيا، أُنجز سنة ٨٣٣، وهو إعادة عمل ضخمة لكتاب «الجغرافيا» لبطليموس من القرن الثاني الميلادي. بنيته بسيطة ومحبطة لمن يقرأه اليوم: قائمة إحداثيات. ألفان وأربعمئة واثنان من المواضع — مدن وجبال وبحار وجزر وأنهار — مرتّبة بحسب «الأقاليم» المناخية، وداخل كل إقليم بحسب خط الطول.</p>
+
+  <p>لكن هذا الترتيب هو ما جعله أداة عمل: من القائمة يمكن استخراج خريطة، وهذا ما فعله الباحث هوبرت داونتشت في القرن العشرين، إذ أخذ الإحداثيات ونقلها على ورق رسم بياني ووصل نقاط الساحل، فحصل على صورة تقريبية للخريطة الأصلية المفقودة. النسخة العربية الباقية محفوظة في مكتبة جامعة ستراسبورغ، ومعها ترجمة لاتينية في مدريد، ولا تحتوي أي منهما خريطة العالم نفسها.</p>
+
+  <p>وأين اختلف عن بطليموس؟ في أمور يسهل قياسها. بطليموس قدّر طول البحر المتوسط بنحو ٦٣ درجة طول، والخوارزمي قدّره بنحو ٥٠ درجة، وهي قيمة قريبة جدًا من الصواب. ورسم المحيطين الأطلسي والهندي كمسطحات مفتوحة لا كبحار مغلقة كما فعل بطليموس. ووضع خط الطول الصفري عند «الجزر الخالدة» غرب إفريقيا، على نحو عشر درجات شرق خط بطليموس، وسار على خطه هذا معظم الجغرافيين المسلمين بعده.</p>
+
+  <p>واختلافه لم يكن في كل مكان بالتساوي: في المناطق التي كانت المعرفة المحلية متاحة له — بلاد الإسلام وإفريقيا والشرق الأقصى — كانت بياناته أدق من بطليموس بوضوح، وفي أوروبا كان ينقل عن بطليموس كما هو. هذا التوزيع نفسه يقول شيئًا عن طريقة عمله: لم يكن يخترع، بل كان يجمع ويصحّح حين يجد ما يصحّح به.</p>
+
+  <figure class="wide">
+    <img src="nile-map.jpg" alt="أقدم خريطة باقية للنيل في كتاب صورة الأرض" loading="lazy">
+    <figcaption><b>النيل في «صورة الأرض».</b> أقدم خريطة باقية للنيل، في مخطوطة كتاب الخوارزمي في الجغرافيا، مع نص عربي حولها. ملكية عامة، ويكيميديا كومنز.</figcaption>
+  </figure>
+
+  <h2 id="s9"><span class="sec-num">٠٩</span>أعمال أخرى</h2>
+<p>ما بقي من كتبه أكثر مما يبدو من العنوانين الكبيرين. ابن النديم في «الفهرست» يذكر له قائمة، ومنها ما وصل ومنها ما عُرف بالاقتباس:</p>
+
+  <p><b>كتابان في الإسطرلاب</b>، أحدهما في استعماله والآخر في صناعته، وهما من أوائل ما كُتب بالعربية في هذا الموضوع. و<b>كتاب الرخامة</b> في المزاول الشمسية، أي الساعات التي تُقرأ من ظل الشمس، وله نسخة في إسطنبول. و<b>رسالة في استخراج تاريخ اليهود</b>، تشرح دورة التثبيت التسع عشرة، وقواعد معرفة يوم أول تشري، والفرق بين التاريخ العبري والتاريخ السلوقي، وحساب متوسط طول الشمس والقمر بالتقويم العبري — وهي مادة قريبة من عمل البيروني وموسى بن ميمون بعده. و<b>مقالتان</b> في اتساع الصباح (معرفة ساعة المشرق في كل بلد) وفي معرفة السمت من الارتفاع. و<b>كتاب التأريخ</b>، وهو كتاب أخبار لم يصل منه شيء، لكن أسقف نصيبين إليا بن شينايا اقتبس منه في القرن الحادي عشر، ووصل الاقتباس إلى سنة ١٦٩ هجرية.</p>
+
+  <p>وهناك عملان لا نستطيع إثبات نصيبه فيهما بدقة. الأول خريطة العالم التي أُعدّت للمأمون، ويُروى أنه أشرف على سبعين جغرافيًا يعملون عليها. والثاني قياس محيط الأرض: الرواية المشهورة أن فريقًا من علماء المأمون قاس طول درجة واحدة من خط الطول في سهل سنجار شمال العراق، فحصل على قيمة قريبة من الصواب، وأن الخوارزمي كان في هذا الفريق. المصادر التي تذكر ذلك متأخرة عن زمانه، ولا يوجد في كتب الخوارزمي نفسه ما يشير إلى مشاركته. الأمانة تقتضي أن نقول: هو من علماء المأمون، والقياس حدث في زمنه، أما دوره الشخصي فيه فخبر متأخر غير مؤكد.</p>
+
+  <h2 id="s10"><span class="sec-num">١٠</span>الطريق إلى أوروبا</h2>
+<p>بين موت الخوارزمي نحو ٨٥٠ ودخول كتبه إلى أوروبا ثلاثة قرون. المسار الذي سلكته معروف في خطوطه الكبرى: من بغداد إلى الأندلس، ومن الأندلس إلى طليطلة، ومن طليطلة إلى مدارس أوروبا في القرن الثاني عشر، حيث كانت حركة ترجمة من العربية إلى اللاتينية يعمل فيها مترجمون مسلمون ويهود ومسيحيون، بعضهم يعرف العربية ولا يعرف اللاتينية، وبعضهم العكس، فيعملون في أزواج.</p>
+
+  <p>كتاب الجبر تُرجم مرتين كبيرتين: الأولى على يد روبرت الشستري في ١١٤٥، وعنوانها اللاتيني «Liber algebrae et almucabala» — ومنها دخلت كلمة algebra إلى اللاتينية ثم إلى لغات أوروبا. والثانية على يد جيرارد الكريموني، مترجم طليطلة الأشهر، الذي نقل إلى اللاتينية عشرات الكتب من بينها «المجسطي». ولا يُعرف على وجه الدقة أي النسختين قرأ من جاء بعده، لكن النسختين معًا ضمنتا أن الكتاب لم يُنسَ.</p>
+
+  <p>وفي ١٢٠٢ نشر ليوناردو البيزي، المعروف بفيبوناتشي، كتابه «Liber Abaci»، فعرض على أوروبا الحساب بالأرقام الهندية عرضًا كاملًا بعد أن تعلّمها في شمال إفريقيا. ومن هنا بدأ صراع طويل بين مدرستين: «الألغوريين» الذين يحسبون بالأرقام المكتوبة على الورق، و«الأباكيين» الذين يحسبون بالحصى على خطوط. الصراع استمر قرونًا، وانتهى لصالح الأرقام، واسم المدرسة الأولى مأخوذ من اسم الخوارزمي.</p>
+
+  <figure class="wide narrow">
+    <img src="abacus-woodcut.jpg" alt="رسم من مارغاريتا فيلوسوفيكا يظهر الحساب بين مدرستين" loading="lazy">
+    <figcaption><b>الحساب بين مدرستين.</b> من كتاب «مارغاريتا فيلوسوفيكا» (١٥٠٣): في الوسط تجلس «الحساب»، وعلى اليمين رجل يحسب بالحصى على خطوط، وعلى اليسار رجل يحسب بالأرقام المكتوبة على طاولة. الصورة من ملكية عامة، عبر ويكيميديا كومنز.</figcaption>
+  </figure>
+
+  <p>ثم جاءت الطباعة، فثبّتت النص. والنسخة العربية الوحيدة الباقية من الجبر، المحفوظة في أكسفورد، هي التي نُشرت سنة ١٨٣١ بالنص العربي ومعه ترجمة إنجليزية على يد فريدريك روزن، وهي التي عرّفت العالم الحديث بالكتاب. وفي ٢٠٠٩ صدرت الطبعة النقدية لرشدي راشد، فعاد البحث إلى الأصل بعد قرن وثلاثة أرباع من الاعتماد على ترجمة واحدة.</p>
+
+  <h2 id="s11"><span class="sec-num">١١</span>كلمتان من اسمه</h2>
+<p>من كل ما كتبه الخوارزمي، بقي في اللغة كلمتان.</p>
+
+  <p><b>الجبر.</b> الكلمة العربية دخلت اللاتينية في عنوان ترجمة روبرت الشستري، وصارت <span dir="ltr">algebra</span>، ومنها إلى الإسبانية والإيطالية والفرنسية والإنجليزية. ولم تكن تعني في البداية «فرعًا من الرياضيات» بل العملية الأولى: إتمام المعادلة. ثم اتسعت الكلمة حتى صارت اسمًا للعلم كله، ثم صارت في القرن العشرين اسمًا لمادة دراسية يدرسها كل طالب في العالم.</p>
+
+  <p><b>الخوارزمي.</b> اسمه في اللاتينية صار <span dir="ltr">Algoritmi</span>، ومنه <span dir="ltr">algorismus</span>، ومنه <span dir="ltr">algorism</span>: اسم فنّ الحساب بالأرقام الهندية. وظلّت الكلمة تعني ذلك قرونًا: كتاب «algorismus» كان كتاب حساب. ثم في القرن العشرين، مع ظهور الحساب الآلي ونظرية الحساب، اتخذت الكلمة معناها الحديث: <span dir="ltr">algorithm</span>، أي إجراء محدّد من خطوات منتهية لحل مسألة. المعنى جديد، والكلمة عمرها ألف سنة، والرجل الذي جاءت منه لم يكن يعرف أنه يسمّي شيئًا لم يُخترع بعد.</p>
+
+  <p>وليس هذا كل ما بقي من اسمه في اللغات. الاسم نفسه صار في الإسبانية <span dir="ltr">guarismo</span>، أي الرقم، وفي البرتغالية <span dir="ltr">algarismo</span>، أي رقم أيضًا. أي أن اسم رجل واحد يعيش في لغات العالم في كلمتين: اسم العلم، واسم الرقم الذي يُحسب به.</p>
+
+  <h2 id="s12"><span class="sec-num">١٢</span>الأثر</h2>
+<p>أثر الخوارزمي في الرياضيات يمكن اختصاره في جملة: قبل كتابه، كانت المسألة تُحلّ؛ وبعده، صارت المعادلة تُدرَس. هذا الفرق يبدو صغيرًا، لكنه الفرق بين الحرفة والعلم. المعادلة التي تُدرَس تحتاج لغة، وتحتاج تصنيفًا، وتحتاج طريقة عامة تعمل مع كل الأعداد لا مع أعداد بعينها. كل هذا في كتابه.</p>
+
+  <p>وبنى عليه من جاء بعده. أبو كامل المصري وسّع الجبر في القرن العاشر، والكرخي أضاف قواعد للجذور، وعمر الخيام صنّف المعادلات التكعيبية وحاول حلّها هندسيًا، وابن الهيثم وشرف الدين الطوسي عملا على معادلات أعلى من الثانية. وفي أوروبا، لم يتحوّل الجبر إلى ما نعرفه اليوم إلا في القرن السابع عشر، حين كتب فييت معادلاته بالحروف سنة ١٥٩١، ثم ديكارت في «الهندسة» سنة ١٦٣٧ فأدخل الترميز الهندسي الذي نستخدمه: س، ص، الأقواس، علامة التساوي. أي أن الصيغة التي ندرسها في المدارس هي الصيغة الأوروبية لفكرة عربية.</p>
+
+  <p>أما أثره في الحساب فربما أعمق. النظام العشري بالموضع، مع الصفر، هو ما جعل الحساب ممكنًا لغير المتخصصين: بدون نظام موضع، لا يوجد خوارزم حساب، وبدون خوارزم حساب، لا يوجد ما يُؤتمت. كل جهاز رقمي اليوم يعمل على تمثيل للأعداد قائم على الفكرة نفسها: قيمة الرقم بحسب موضعه. حين نقول إن الحاسوب يحسب، فإنه يحسب في نظام ورثناه من كتاب مفقود.</p>
+
+  <p>ولا يخلو الأمر من مبالغة في الاتجاه الآخر. تومر، في ترجمته لسيرته في «قاموس السيرة العلمية»، كتب أن إنجازه العلمي «كان في أفضل حالاته متوسطًا»، ورأى كروسلي أنه «قد لا يكون أصيلًا كثيرًا». ومن ناحية أخرى، يرى غاندز أن الخوارزمي «أحق بلقب أبي الجبر من ديوفنطس»، لأنه أول من علّم الجبر لذاته وبصورة ابتدائية. ويرى راشد أن أصالة تصوّره لا يمكن المبالغة فيها. الحقيقة بينهما على الأرجح: لم يخترع المعادلة، لكنه اخترع العلم الذي يدرسها، وهذا يكفي.</p>
+
+  <p>وبقي اسمه في السماء أيضًا: فوهة على الجانب البعيد من القمر تحمل اسمه، وكويكبان صغيران سُمّيا باسمه في الثمانينيات والتسعينيات. وطابع بريدي سوفييتي صدر سنة ١٩٨٣ بمناسبة مرور ١٢٠٠ سنة على ميلاده، وعليه صورة متخيَّلة لرجل لم يرسمه أحد في حياته.</p>
+
+      <h3 id="works">أعماله في نظرة</h3><div class="works"><div class="wrow h"><span>العمل</span><span>التاريخ</span><span>ما فيه</span><span>الحالة</span></div><div class="wrow"><span class="t">المختصر في حساب الجبر والمقابلة</span><span class="d">نحو ٨٢٠</span><span class="c">ست صور للمعادلات، الجبر والمقابلة، براهين هندسية، مساحات وأحجام، المواريث</span><span class="state keep">باقٍ</span></div><div class="wrow"><span class="t">كتاب الحساب بالهندي (الجمع والتفريق)</span><span class="d">نحو ٨٢٥</span><span class="c">الأرقام التسعة والصفر، نظام الموضع، العمليات الأربع، الحساب على التخت</span><span class="state lost">العربي مفقود</span></div><div class="wrow"><span class="t">الزيج السند هند</span><span class="d">نحو ٨٢٠–٨٣٠</span><span class="c">٣٧ بابًا و١١٦ جدولًا: تقاويم، كواكب، جيوب، كسوف، رؤية الهلال</span><span class="state lost">العربي مفقود</span></div><div class="wrow"><span class="t">صورة الأرض</span><span class="d">٨٣٣</span><span class="c">٢٤٠٢ إحداثيًا للمواضع، مرتّبة بالأقاليم، تصحيح لبطليموس</span><span class="state keep">باقٍ</span></div><div class="wrow"><span class="t">كتاب الرخامة</span><span class="d">—</span><span class="c">المزاول الشمسية وقراءة الوقت من الظل</span><span class="state part">مخطوطات</span></div><div class="wrow"><span class="t">كتابان في الإسطرلاب</span><span class="d">—</span><span class="c">صناعة الآلة واستعمالها</span><span class="state part">مخطوطات</span></div><div class="wrow"><span class="t">رسالة في استخراج تاريخ اليهود</span><span class="d">—</span><span class="c">التقويم العبري، دورة التثبيت، حساب متوسط الشمس والقمر</span><span class="state keep">باقٍ</span></div><div class="wrow"><span class="t">كتاب التأريخ</span><span class="d">—</span><span class="c">أخبار، وصل منه اقتباس عند إليا بن شينايا</span><span class="state lost">مفقود</span></div></div>
+      <div class="unk" id="unknown"><span class="k">OPEN QUESTIONS</span><h2>ما لا نعرفه</h2><ul><li>مكان ميلاده. النسبة تقول خوارزم، والطبري يقول قُطربُّل قرب بغداد، وراشد يقرأ العبارة على أنها لشخصين. لا حسم.</li><li>سنتا الميلاد والوفاة. كل ما لدينا تقريب: نحو ٧٨٠ ونحو ٨٥٠، ولا يوم واحد بيقين.</li><li>هل قرأ أقليدس؟ كتابه يستخدم أشكالًا هندسية، لكن أحدًا لا يعرف إن كان درس «الأصول» أم أخذ الهندسة من مصادر أخرى.</li><li>هل شارك فعلًا في قياس محيط الأرض في سنجار؟ الرواية متأخرة عن زمانه، ولا تذكرها كتبه.</li><li>نص كتابه في الحساب. العربي مفقود، واللاتيني الذي بقي تغيّر عن الأصل، وعنوان الأصل نفسه غير معروف.</li><li>تاريخ كتابة الجبر بالضبط. نعرف أنه أُهدي إلى المأمون، وأن المأمون حكم بين ٨١٣ و٨٣٣.</li><li>شكله. كل الصور التي نراها له رُسمت بعد موته بألف سنة، ولا واحدة منها مبنية على وصف معاصر.</li></ul></div>
+      <h3 id="timeline">خط زمني</h3><ul class="tl"><li><span class="yr">٧٥١</span><span class="ev">معركة نهر طلاس، وروايات متأخرة عن وصول صناعة الورق إلى المشرق.</span></li><li><span class="yr">٧٦٢</span><span class="ev">تأسيس بغداد المدورة، وبداية تحوّلها إلى مركز علم وتجارة.</span></li><li><span class="yr">نحو ٧٧٠</span><span class="ev">بعثة هندية تصل إلى بلاط بغداد ومعها نصوص فلكية، ومنها ما عُرف بـ«السند هند».</span></li><li><span class="yr">نحو ٧٨٠</span><span class="ev">مولد الخوارزمي، في مكان غير محدد بيقين.</span></li><li><span class="yr">٧٨٦</span><span class="ev">هارون الرشيد خليفة، وبداية رعاية واسعة للترجمة والعلم.</span></li><li><span class="yr">٨١٣</span><span class="ev">المأمون خليفة بعد حرب مع أخيه، وتوسّع بيت الحكمة والمراصد.</span></li><li><span class="yr">نحو ٨٢٠</span><span class="ev">«المختصر في حساب الجبر والمقابلة»، مهدًى إلى المأمون.</span></li><li><span class="yr">نحو ٨٢٥</span><span class="ev">كتاب الحساب بالهندي، الذي لم يصل إلا بصيغ لاتينية.</span></li><li><span class="yr">٨٣٣</span><span class="ev">«صورة الأرض» بألفين وأربعمئة موضع.</span></li><li><span class="yr">نحو ٨٥٠</span><span class="ev">وفاته، في مكان غير معروف أيضًا.</span></li><li><span class="yr">نحو ١٠٠٠</span><span class="ev">المجريطي ينقّح «الزيج» في الأندلس.</span></li><li><span class="yr">١١٢٦</span><span class="ev">ترجمة لاتينية لجداول الزيج، يُرجَّح أنها لأديلارد الباثي.</span></li><li><span class="yr">١١٤٥</span><span class="ev">روبرت الشستري يترجم الجبر إلى اللاتينية، ومن العنوان تأتي كلمة algebra.</span></li><li><span class="yr">١٢٠٢</span><span class="ev">فيبوناتشي ينشر «Liber Abaci» فيعرض الأرقام الهندية على أوروبا.</span></li><li><span class="yr">١٥٠٣</span><span class="ev">«مارغاريتا فيلوسوفيكا»، وفيها صراع الحصى والأرقام مرسومًا.</span></li><li><span class="yr">١٨٣١</span><span class="ev">روزن ينشر النص العربي للجبر مع ترجمة إنجليزية.</span></li><li><span class="yr">٢٠٠٩</span><span class="ev">رشدي راشد ينشر الطبعة النقدية «بدايات الجبر».</span></li></ul>
+      <h3 id="sources">المصادر</h3><ul class="srcs"><li><span class="i">01</span><div><div class="n">MacTutor History of Mathematics Archive</div><div class="d">سيرة الخوارزمي بقلم J. J. O’Connor و E. F. Robertson، جامعة سانت أندروز: الحياة، الصور الست، الجبر والمقابلة، الزيج، الجغرافيا.</div><a class="u" href="https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/" target="_blank" rel="noopener">mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/</a></div></li><li><span class="i">02</span><div><div class="n">Encyclopædia Britannica</div><div class="d">مادة «al-Khwārizmī»: التواريخ التقريبية، بيت الحكمة، الكتب الثلاثة الكبرى، قياس سنجار.</div><a class="u" href="https://www.britannica.com/biography/al-Khwarizmi" target="_blank" rel="noopener">www.britannica.com/biography/al-Khwarizmi</a></div></li><li><span class="i">03</span><div><div class="n">The Algebra of Mohammed ben Musa</div><div class="d">تحرير وترجمة Frederic Rosen، لندن ١٨٣١: النص العربي والترجمة الإنجليزية، ومنه المسائل والبراهين والمقدمة.</div><a class="u" href="https://archive.org/details/algebraofmohamme00khuwuoft" target="_blank" rel="noopener">archive.org/details/algebraofmohamme00khuwuoft</a></div></li><li><span class="i">04</span><div><div class="n">Al-Khwārizmī: The Beginnings of Algebra</div><div class="d">تحرير ودراسة Roshdi Rashed، ساقي بوكس، ٢٠٠٩: الطبعة النقدية للنص، وقسم المواريث، وقراءة راشد لعبارة الطبري.</div><a class="u" href="https://saqibooks.com/books/saqi/al-khwarizmi/" target="_blank" rel="noopener">saqibooks.com/books/saqi/al-khwarizmi/</a></div></li><li><span class="i">05</span><div><div class="n">Thus Spake al-Khwārizmī</div><div class="d">J. N. Crossley و A. S. Henry، ترجمة إنجليزية لنص مخطوط كامبريدج Ii.vi.5، Historia Mathematica ١٧ (١٩٩٠)، ص ١٠٣–١٣١.</div><a class="u" href="https://doi.org/10.1016/0315-0860(90)90048-I" target="_blank" rel="noopener">doi.org/10.1016/0315-0860(90)90048-I</a></div></li><li><span class="i">06</span><div><div class="n">The Fihrist of al-Nadīm</div><div class="d">ابن النديم، «الفهرست»، ترجمة Bayard Dodge، دار نشر جامعة كولومبيا، ١٩٧٠: قائمة كتب الخوارزمي.</div></div></li><li><span class="i">07</span><div><div class="n">Dictionary of Scientific Biography</div><div class="d">G. J. Toomer، مادة «Al-Khwārizmī»، المجلد السابع، ١٩٧٣: النسبة واللقبان، وقراءته النقدية لأعماله.</div></div></li><li><span class="i">08</span><div><div class="n">Wikipedia</div><div class="d">مادة «Al-Khwarizmi»: تفاصيل الزيج والمخطوطات والتواريخ، مع مراجعها الأصلية، للمراجعة العامة.</div><a class="u" href="https://en.wikipedia.org/wiki/Al-Khwarizmi" target="_blank" rel="noopener">en.wikipedia.org/wiki/Al-Khwarizmi</a></div></li><li><span class="i">09</span><div><div class="n">Wikimedia Commons</div><div class="d">الصور: مخطوطات وخرائط ورسوم في الملكية العامة، ورابط كل ملف على صفحة الصورة نفسها.</div><a class="u" href="https://commons.wikimedia.org/" target="_blank" rel="noopener">commons.wikimedia.org/</a></div></li></ul><p class="note">الترجمة العربية لمقدمة الخوارزمي منقولة عن ترجمة روزن الإنجليزية، وليست نقلًا مباشرًا من المخطوط العربي، وقد أشرنا إلى ذلك في موضعه. المسائل الست والبرهان الهندسي كما وصفهما روزن. الروايات التي لا سند معاصر لها — خبر الورق في طلاس، ودور الخوارزمي في قياس سنجار — عُرضت في النص على أنها روايات متأخرة، لا كأخبار مؤكدة.</p>
+      <div class="author">
+        <div><b>AHMED GAMAA</b><span>Zewail City of Science and Technology</span></div>
+        <div class="mark">RECORD 001 / ١<br>آخر تحديث: 2026-12-24</div>
+      </div>
+      <nav class="pager">
+        <a href="index.html"><span class="l">← ARCHIVE</span><span class="t">كل المداخل</span></a>
+        <a href="index.html#about"><span class="l">NEXT</span><span class="t">كيف يُضاف عالم جديد</span></a>
+      </nav>
+    </article>
+    <nav class="toc-rail" aria-label="محتويات الصفحة">
+      <div class="k">ON THIS PAGE</div>
+      <ol><li><a href="#rcard"><span class="n">—</span>بطاقة المدخل</a></li><li><a href="#s1"><span class="n">٠١</span>الاسم والزمن والمكان</a></li><li><a href="#s2"><span class="n">٠٢</span>بغداد وبيت الحكمة</a></li><li><a href="#s3"><span class="n">٠٣</span>الورق: الشرط الذي لا يُرى</a></li><li><a href="#s4"><span class="n">٠٤</span>الجبر والمقابلة: الكتاب</a></li><li><a href="#s5"><span class="n">٠٥</span>مسألة واحدة، بالرسم</a></li><li><a href="#s6"><span class="n">٠٦</span>الحساب بالهندي: الكتاب المفقود</a></li><li><a href="#s7"><span class="n">٠٧</span>الزيج: السماء في جداول</a></li><li><a href="#s8"><span class="n">٠٨</span>صورة الأرض</a></li><li><a href="#s9"><span class="n">٠٩</span>أعمال أخرى</a></li><li><a href="#s10"><span class="n">١٠</span>الطريق إلى أوروبا</a></li><li><a href="#s11"><span class="n">١١</span>كلمتان من اسمه</a></li><li><a href="#s12"><span class="n">١٢</span>الأثر</a></li><li><a href="#works"><span class="n">—</span>أعماله في نظرة</a></li><li><a href="#unknown"><span class="n">—</span>ما لا نعرفه</a></li><li><a href="#timeline"><span class="n">—</span>خط زمني</a></li><li><a href="#sources"><span class="n">—</span>المصادر</a></li></ol>
+    </nav>
+  </div>
+  <details class="toc-m">
+    <summary>في هذه الصفحة</summary>
+    <ol><li><a href="#rcard"><span class="n">—</span>بطاقة المدخل</a></li><li><a href="#s1"><span class="n">٠١</span>الاسم والزمن والمكان</a></li><li><a href="#s2"><span class="n">٠٢</span>بغداد وبيت الحكمة</a></li><li><a href="#s3"><span class="n">٠٣</span>الورق: الشرط الذي لا يُرى</a></li><li><a href="#s4"><span class="n">٠٤</span>الجبر والمقابلة: الكتاب</a></li><li><a href="#s5"><span class="n">٠٥</span>مسألة واحدة، بالرسم</a></li><li><a href="#s6"><span class="n">٠٦</span>الحساب بالهندي: الكتاب المفقود</a></li><li><a href="#s7"><span class="n">٠٧</span>الزيج: السماء في جداول</a></li><li><a href="#s8"><span class="n">٠٨</span>صورة الأرض</a></li><li><a href="#s9"><span class="n">٠٩</span>أعمال أخرى</a></li><li><a href="#s10"><span class="n">١٠</span>الطريق إلى أوروبا</a></li><li><a href="#s11"><span class="n">١١</span>كلمتان من اسمه</a></li><li><a href="#s12"><span class="n">١٢</span>الأثر</a></li><li><a href="#works"><span class="n">—</span>أعماله في نظرة</a></li><li><a href="#unknown"><span class="n">—</span>ما لا نعرفه</a></li><li><a href="#timeline"><span class="n">—</span>خط زمني</a></li><li><a href="#sources"><span class="n">—</span>المصادر</a></li></ol>
+  </details>
+</div>
+</main>
+<script>
+(function(){
+  var head=document.querySelector('.site-head'),last=window.scrollY;
+  addEventListener('scroll',function(){var y=window.scrollY;
+    head.classList.toggle('stuck',y>4);
+    if(y>140&&y>last+6)head.classList.add('hide');
+    else if(y<last-6||y<140)head.classList.remove('hide');
+    last=y;},{passive:true});
+  var bar=document.getElementById('prog');
+  var links=[].slice.call(document.querySelectorAll('.toc-rail a'));
+  var targets=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  function onScroll(){
+    var h=document.documentElement;
+    var p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);
+    bar.style.width=(p*100).toFixed(2)+'%';
+    var best=-1;
+    targets.forEach(function(t,i){if(t&&t.getBoundingClientRect().top<160)best=i;});
+    links.forEach(function(a,i){a.classList.toggle('on',i===best);});
+  }
+  document.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+})();
+</script><footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><svg class="mk" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.4" y="1.4" width="21.2" height="21.2" fill="none" stroke="#252C34" stroke-width="1.2"/><rect x="8.4" y="8.4" width="7.2" height="7.2" fill="#C6F24E"/><path d="M1.4 1.4 L8.4 8.4 M22.6 1.4 L15.6 8.4 M1.4 22.6 L8.4 15.6 M22.6 22.6 L15.6 15.6" stroke="#252C34" stroke-width="1.2"/></svg><span><b>ثروة فكرية</b><span>INTELLECTUAL WEALTH</span></span></a>
+        <p>أرشيف واحد لسِيَر العلماء: صفحة لكل عالم، بمصادر لكل دعوى، وما لا نعرفه مكتوب صريحًا.</p>
+      </div>
+      <div>
+        <h4>SECTIONS</h4>
+        <ul>
+          <li><a href="index.html">الأرشيف</a></li>
+          <li><a href="index.html#timeline">الخط الزمني</a></li>
+          <li><a href="index.html#about">عن المشروع</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>ELSEWHERE</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@awwalsatr/videos" target="_blank" rel="noopener">قناة أول سطر</a></li>
+          <li><a href="https://www.youtube.com/@awwalsatr/videos" target="_blank" rel="noopener">٢٠٠٠ عالم · السلسلة</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="colophon">
+      <span>AHMED GAMAA · Zewail City of Science and Technology</span>
+      <span>ثروة فكرية — INTELLECTUAL WEALTH</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
