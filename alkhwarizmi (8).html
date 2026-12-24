@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الخوارزمي: ملف كامل — حياته، كتبه، الجبر، والأرقام | ٢٠٠٠ عالم</title>
+<meta name="description" content="ملف مرجعي عن محمد بن موسى الخوارزمي: حياته في بغداد وبيت الحكمة، كتاب الجبر والمقابلة، كتاب الحساب بالهندي، الزيج، صورة الأرض، تاريخ الترجمة، ومن أين جاءت كلمتا algebra وalgorithm. بمصادر أكاديمية.">
+<meta property="og:title" content="الخوارزمي: ملف كامل">
+<meta property="og:description" content="حياته، كتبه واحدًا واحدًا، الجبر والمقابلة، الأرقام، الزيج، الجغرافيا، وأثر اسمه في لغتنا اليوم.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<style>
+/* ---- reference-file components (v2) ---- */
+.quick{margin:2.4rem auto;padding:1.4rem 1.6rem;background:var(--paper-2);border:1px solid var(--line);border-inline-start:3px solid var(--olive)}
+.quick h2{font-family:var(--sans);font-size:.74rem;letter-spacing:.18em;font-weight:600;color:var(--olive);margin:0 0 .9rem;text-transform:none}
+.quick ul{margin:0;padding-inline-start:1.1rem}
+.quick li{margin-bottom:.6rem;font-size:.95rem;line-height:1.8}
+.quick li:last-child{margin-bottom:0}
+.quick b{font-weight:600;color:var(--ink)}
+
+.toc{margin:2.4rem auto;padding:1.3rem 1.5rem;border-block:1px solid var(--line)}
+.toc h2{font-family:var(--sans);font-size:.74rem;letter-spacing:.18em;font-weight:600;color:var(--olive);margin:0 0 .8rem}
+.toc ol{margin:0;padding:0;list-style:none;counter-reset:toc;column-count:2;column-gap:2.2rem}
+.toc li{counter-increment:toc;break-inside:avoid;padding:.28rem 0;font-size:.93rem}
+.toc li::before{content:counter(toc,decimal-leading-zero);font-family:var(--sans);font-size:.7rem;letter-spacing:.1em;color:var(--olive-2);margin-inline-end:.55rem}
+.toc a{text-decoration:none;color:var(--ink-2);border-bottom:1px solid transparent}
+.toc a:hover{color:var(--ink);border-bottom-color:var(--olive-2)}
+
+.defn{margin:1.8rem auto;padding:1.1rem 1.3rem;background:var(--paper-2);border-inline-start:2px solid var(--olive)}
+.defn .term{display:flex;align-items:baseline;gap:.6rem;margin-bottom:.35rem}
+.defn .term b{font-family:var(--serif);font-size:1.15rem}
+.defn .term span{font-size:.74rem;letter-spacing:.12em;color:var(--muted);direction:ltr}
+.defn p{margin:0;font-size:.95rem;line-height:1.85;color:var(--ink-2)}
+
+.eq{font-family:var(--sans);direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap;background:rgba(92,107,52,.10);padding:0 .3em;font-size:.94em}
+
+.works{display:block;border-top:1px solid var(--line);margin:1.6rem auto 2.4rem;font-size:.9rem}
+.article > .works{max-width:var(--wide)}
+.works-row{display:grid;grid-template-columns:1.45fr .72fr 2.1fr .78fr;gap:1rem;padding:.8rem .2rem;border-bottom:1px solid var(--line-soft);align-items:baseline}
+.works-row.head{font-size:.7rem;letter-spacing:.14em;color:var(--muted);font-weight:600;padding-block:.5rem}
+.works-row .t{font-weight:600;line-height:1.6}
+.works-row .d{font-family:var(--serif);font-size:.92rem;color:var(--olive-ink);white-space:nowrap}
+.works-row .c{font-size:.87rem;color:var(--ink-2);line-height:1.75}
+.works-row .s{font-size:.76rem;letter-spacing:.03em;white-space:nowrap}
+.works-row .keep{color:var(--olive)}
+.works-row .lost{color:#8a5a3b}
+.works-row .part{color:var(--muted)}
+
+.author-box{display:grid;grid-template-columns:14rem minmax(0,1fr);gap:1.4rem;align-items:start;margin:3.2rem auto 0;padding:1.4rem 1.6rem;border:1px solid var(--line);background:var(--paper-2)}
+.author-box b{display:block;font-size:.86rem;letter-spacing:.14em}
+.author-box span{display:block;font-size:.76rem;color:var(--muted);margin-top:.25rem;line-height:1.6}
+.author-box p{margin:0;font-size:.9rem;line-height:1.85;color:var(--ink-2)}
+
+@media (max-width:640px){
+  .toc ol{column-count:1}
+  .works-row{grid-template-columns:1fr auto;row-gap:.15rem}
+  .works-row.head{display:none}
+  .works-row .c{grid-column:1 / -1;font-size:.85rem}
+  .works-row .s{text-align:left}
+  .author-box{grid-template-columns:1fr;gap:.8rem}
+  .quick,.toc,.defn{padding:1.1rem 1.15rem}
+}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="inner">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.2" y="1.2" width="21.6" height="21.6" fill="none" stroke="#5c6b34" stroke-width="1.7"/><rect x="8" y="8" width="8" height="8" fill="#5c6b34"/></svg>
+      <div>
+        <b>٢٠٠٠ عالم</b>
+        <span>AHMED GAMAA</span>
+      </div>
+    </a>
+    <nav class="nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="index.html#articles">المقالات</a>
+      <a class="hide-sm" href="#works">أعماله</a>
+      <a class="hide-sm" href="#sources">المصادر</a>
+      <a class="cta" href="https://www.youtube.com/@awwalsatr/videos" target="_blank" rel="noopener">القناة</a>
+    </nav>
+  </div>
+</header>
+
+<section class="cover">
+  <div class="grain"></div>
+  <div class="inner">
+    <div class="cover-text">
+      <span class="kicker"><span class="dash"></span> ٢٠٠٠ عالم · ملف مرجعي</span>
+      <h1>الخوارزمي</h1>
+      <p class="sub">حياته، وكتبه واحدًا واحدًا، والمسألة التي صارت علمًا، والكتاب الذي صار اسمه كلمة في كل لغة.</p>
+      <div class="rule"></div>
+      <div class="byline">
+        <b>AHMED GAMAA</b>
+        <span>Zewail City of Science and Technology</span>
+        <span class="dot">·</span>
+        <span>٢٤ ديسمبر ٢٠٢٦</span>
+        <span class="dot">·</span>
+        <span>قراءة ٢١ دقيقة</span>
+      </div>
+    </div>
+    <figure class="cover-fig"><svg viewBox="0 0 300 300" role="img" style="direction:rtl" aria-label="مربع تحيط به أربعة مستطيلات، وزواياه الأربع ناقصة"><rect x="105" y="30" width="90" height="75" fill="rgba(139,154,91,0.07)" stroke="#8b9a5b" stroke-width="1" stroke-opacity="0.9"/><rect x="105" y="195" width="90" height="75" fill="rgba(139,154,91,0.07)" stroke="#8b9a5b" stroke-width="1" stroke-opacity="0.9"/><rect x="30" y="105" width="75" height="90" fill="rgba(139,154,91,0.07)" stroke="#8b9a5b" stroke-width="1" stroke-opacity="0.9"/><rect x="195" y="105" width="75" height="90" fill="rgba(139,154,91,0.07)" stroke="#8b9a5b" stroke-width="1" stroke-opacity="0.9"/><rect x="105" y="105" width="90" height="90" fill="rgba(139,154,91,0.30)" stroke="#8b9a5b" stroke-width="1.2"/><rect x="30" y="30" width="75" height="75" fill="none" stroke="#8b9a5b" stroke-width="1" stroke-opacity="0.55" stroke-dasharray="4 5"/><rect x="195" y="30" width="75" height="75" fill="none" stroke="#8b9a5b" stroke-width="1" stroke-opacity="0.55" stroke-dasharray="4 5"/><rect x="30" y="195" width="75" height="75" fill="none" stroke="#8b9a5b" stroke-width="1" stroke-opacity="0.55" stroke-dasharray="4 5"/><rect x="195" y="195" width="75" height="75" fill="none" stroke="#8b9a5b" stroke-width="1" stroke-opacity="0.55" stroke-dasharray="4 5"/></svg><figcaption>المربع وعشرة الجذور: أربعة مستطيلات حول المربع، وأربع زوايا ناقصة. الخط المتقطّع هو ما يُضيفه الخوارزمي لتكتمل المساحة.</figcaption></figure>
+  </div>
+</section>
+
+<main>
+<article class="article">
+
+  <p class="lead">هذا ملف عن رجل لم يُكتب عنه في حياته سطر واحد، ثم صار اسمه مكتوبًا في كل هاتف. محمد بن موسى الخوارزمي، عالم من بغداد في القرن الثالث الهجري، كتب أول كتاب منظّم في الجبر، وأول شرح منهجي للأرقام الهندية، وجداول فلكية، وكتابًا في جغرافيا الأرض. لكن الذي بقي منه أكثر مما كتب: كلمتان في كل لغة، ومادة دراسية، وطريقة في التفكير لم تكن موجودة قبله.</p>
+
+  <div class="quick">
+    <h2>الملف في ست نقاط</h2>
+    <ul>
+      <li><b>من هو:</b> أبو جعفر محمد بن موسى الخوارزمي، عالم رياضيات وفلك وجغرافيا، عمل في بيت الحكمة في بغداد زمن المأمون.</li>
+      <li><b>متى:</b> وُلد نحو ٧٨٠ ميلادية وتوفي نحو ٨٥٠. كل التواريخ تقريبية، ولا نعرف يومًا واحدًا بيقين.</li>
+      <li><b>أهم كتاب:</b> «المختصر في حساب الجبر والمقابلة»، نحو ٨٢٠، ومنه كلمة algebra.</li>
+      <li><b>الكتاب الثاني:</b> كتاب الحساب بالأرقام الهندية، عربيَّه مفقود، ولاتينيَّه هو أصل كلمة algorithm.</li>
+      <li><b>عمله الآخر:</b> «الزيج السند هند» في الفلك، و«صورة الأرض» في الجغرافيا بألفين وأربعمئة موقع تقريبًا.</li>
+      <li><b>أثره:</b> فصل الجبر عن الحساب والهندسة كعلم قائم بذاته، وأدخل نظام الموضع العشري إلى العالم غربًا.</li>
+    </ul>
+  </div>
+
+  <nav class="toc">
+    <h2>المحتويات</h2>
+    <ol>
+      <li><a href="#s1">الاسم والزمن والمكان</a></li>
+      <li><a href="#s2">بغداد وبيت الحكمة</a></li>
+      <li><a href="#s3">الورق: الشرط الذي لا يُرى</a></li>
+      <li><a href="#s4">الجبر والمقابلة: الكتاب</a></li>
+      <li><a href="#s5">مسألة واحدة، بالرسم</a></li>
+      <li><a href="#s6">الحساب بالهندي: الكتاب المفقود</a></li>
+      <li><a href="#s7">الزيج: السماء في جداول</a></li>
+      <li><a href="#s8">صورة الأرض</a></li>
+      <li><a href="#s9">أعمال أخرى</a></li>
+      <li><a href="#s10">الطريق إلى أوروبا</a></li>
+      <li><a href="#s11">كلمتان من اسمه</a></li>
+      <li><a href="#s12">الأثر</a></li>
+      <li><a href="#unknown">ما لا نعرفه</a></li>
+      <li><a href="#timeline">خط زمني</a></li>
+      <li><a href="#sources">المصادر</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="s1"><span class="sec-num">٠١</span>الاسم والزمن والمكان</h2>
+
+  <p>اسمه الكامل كما تذكره المصادر: أبو جعفر محمد بن موسى الخوارزمي. «الخوارزمي» نسبة إلى خوارزم، الإقليم الذي كان جنوب بحر آرال، في أوزبكستان وتركمانستان اليوم. ومعنى النسبة أن عائلته من هناك، لا أنه وُلد فيها بالضرورة. المؤرخ الطبري يضيف إليه لقبين آخرين: «القطربلي»، نسبة إلى قُطربُّل، منطقة بين دجلة والفرات قريبة من بغداد، و«المجوسي»، أي من أصل زرادشتي.</p>
+
+  <p>هذان اللقبان فتحا بابًا للجدل. المستشرق جيرالد تومر قرأهما على أنهما يصفانه: رجل من أصل إيراني، أسرة جاءت من خوارزم ثم استوطنت قرب بغداد، وكان أجداده زرادشتيين ثم صار هو مسلمًا، ودليل إسلامه المقدمة الورعة التي كتبها لكتابه في الجبر. أما رشدي راشد فيرى أن عبارة الطبري مشوّهة في النسخ، وأنها في الأصل تذكر شخصين لا شخصًا واحدًا: «محمد بن موسى الخوارزمي» و«المجوسي القطربلي»، وأن حرف الواو سقط من نسخة قديمة. وحين يترتب على كلمة واحدة أصلُ رجل ومذهبه، فالأفضل أن نترك الباب مفتوحًا.</p>
+
+  <p>أما التاريخ فلا يفتح بابًا. لا نعرف سنة مولده ولا سنة وفاته، وما نستخدمه تقريب: وُلد نحو ٧٨٠، وتوفي نحو ٨٥٠. ما نعرفه بيقين هو نطاق عمله: بين ٨١٣ و٨٣٣، أي في حكم المأمون، وهو النطاق الذي أُهدي فيه كتاب الجبر إلى الخليفة، وكُتب فيه «صورة الأرض» سنة ٨٣٣. المصادر العربية القديمة نفسها لا تعطينا أكثر من ذلك: ابن النديم في «الفهرست» يذكر له ترجمة قصيرة وقائمة كتب، ولا يذكر تاريخًا.</p>
+
+  <p>وهناك احتمال آخر يزيد الصورة ضبابًا: الباحث دوغلاس دنلوب طرح أن الخوارزمي قد يكون هو نفسه محمد بن موسى بن شاكر، أكبر الإخوة الثلاثة «بني موسى» الذين كانوا زملاءه في بيت الحكمة. الفكرة لم تُثبت ولم تُنفَ، ومعظم الباحثين لا يتبعونها، لكنها تذكّرنا بأن رجلًا بهذا الأثر لم يصلنا عنه إلا ما وصل عن طريقه هو: كتبه.</p>
+
+  <h2 id="s2"><span class="sec-num">٠٢</span>بغداد وبيت الحكمة</h2>
+
+  <p>بغداد في زمن الخوارزمي لم تكن مدينة عادية. بُنيت سنة ١٤٥ هجرية على شكل دائرة، وفي أقل من قرن صارت أكبر مركز للتجارة والترجمة في العالم. هارون الرشيد، الذي وُلد الخوارزمي في أول سنين حكمه تقريبًا، جلب إلى بلاطه الشعراء والأطباء والمترجمين، وكانت خزائنه تجمع المخطوطات من بيزنطة والهند وفارس.</p>
+
+  <p>بعد موت هارون سنة ٨٠٩ دخل ابناه الأمين والمأمون في حرب، وانتهت سنة ٨١٣ بمقتل الأمين وولاية المأمون. المأمون كان مختلفًا في شيء واحد مهم: لم يكتفِ بجمع الكتب، بل أنشأ مؤسسة لترجمتها ونسخها والبناء عليها، عُرفت باسم بيت الحكمة. وفي روايات المؤرخين أن المأمون أرسل من يشتري مخطوطات يونانية من القسطنطينية، وأنه أمر بإنشاء مرصدين لرصد حركة الكواكب.</p>
+
+  <p>في هذا البيت عمل الخوارزمي مع أخوين من أسرة بني موسى، وكانت مهمتهم ترجمة النصوص اليونانية ودراسة الرياضيات والفلك والهندسة، وكتابة أعمال جديدة فوقها. وإلى المأمون نفسه أهدى الخوارزمي كتابين على الأقل: كتاب الجبر، وكتابه في جداول الفلك. هذه ليست تفصيلة صغيرة: الإهداء يعني أن العمل كان ممولًا ومطلوبًا من أعلى سلطة في الدولة، وأن الرياضيات في بغداد لم تكن هواية أفراد بل مشروع دولة.</p>
+
+  <p>وكان للترجمة أثر عكسي أيضًا. الخوارزمي قرأ في بيت الحكمة ما ترجمه غيره: الهندسة اليونانية، والفلك الهندي والفارسي، والحساب الهندي. من هذا الخليط، ومعرفة محلية بأرقام الناس ومعاملاتهم، خرج كتابه في الجبر. ولذلك يصف مؤرخو الرياضيات عمله بأنه أول عمل «عربي» بالمعنى الدقيق: لم يكن ترجمة لكتاب قديم، بل بناء جديد بأدوات قديمة.</p>
+
+  <figure class="wide">
+    <img src="baghdad-map.jpg" alt="خريطة بغداد المدورة في العصر العباسي" loading="lazy">
+    <figcaption><b>بغداد في القرن الثالث الهجري.</b> المدينة المدورة في الوسط، وحولها الأرباض والقنوات ونهر دجلة. الخوارزمي عمل في هذه المدينة في زمن المأمون. المصدر: ويكيميديا كومنز، ملكية عامة.</figcaption>
+  </figure>
+
+  <h2 id="s3"><span class="sec-num">٠٣</span>الورق: الشرط الذي لا يُرى</h2>
+
+  <p>لا يُذكر بيت الحكمة عادة دون الورق، ولا بد من الحذر هنا. الرواية المشهورة تقول إن صناعة الورق وصلت إلى العالم الإسلامي بعد معركة نهر طلاس سنة ١٥١ هجرية (٧٥١ ميلادية)، حين أُسر صينيون من بينهم صنّاع ورق، وأن أول مصنع ورق في بغداد أُسس بعد ذلك بسنوات. هذه الرواية يذكرها مؤرخون متأخرون، ولا يوجد لها سند معاصر للمعركة نفسها، فالأصح أن تُقرأ كحكاية عن انتشار الصنعة لا كخبر موثّق عن أسرى.</p>
+
+  <p>لكن النتيجة نفسها لا يختلف عليها أحد: في القرن الثالث الهجري كان الورق في بغداد سلعة متاحة، وكانت فيه دكاكين الورّاقين الذين ينسخون ويبيعون. والورق غيّر شيئًا محددًا في تاريخ العلم: جعل النسخ أرخص من الرَّق، وجعل الكتاب الواحد قابلًا لأن يكون له عدة نسخ في عدة مدن. علم بلا ورق يحتاج ذاكرة استثنائية، وعلم بورق يحتاج مكتبة. بيت الحكمة كان ممكنًا لأن الورق كان ممكنًا.</p>
+
+  <p>وهذه أيضًا ليست تفصيلة خلفية: عندما ننظر إلى ما بقي من كتب الخوارزمي نجد أن كتاب الجبر وصلنا في نسخة عربية واحدة، والباقي وصل مترجمًا. الكتاب الذي كُتب مرة واحدة وانتشر في نسخ كثيرة هو الذي يعيش بعد صاحبه بألف سنة. والكتب التي لم تُنسخ ماتت.</p>
+
+  <h2 id="s4"><span class="sec-num">٠٤</span>الجبر والمقابلة: الكتاب</h2>
+
+  <p>عنوانه الكامل: «الكتاب المختصر في حساب الجبر والمقابلة». كلمة «مختصر» هنا لا تعني قصيرًا، بل جامعًا لِما يحتاجه القارئ، وهي الكلمة التي استخدمها المؤلفون العرب للكتاب الذي يُغني عن غيره. الكتاب مكتوب بالعربية، ومقسوم إلى قسمين كبيرين: قسم في نظرية المعادلات، وقسم في حساب المواريث والوصايا. وهذا التقسيم نفسه هو أطروحة الكتاب: الرياضيات ليست تأملًا في الأعداد، بل أداة لحل مشكلات الناس، أولها أن يموت رجل ويُقسَّم ماله.</p>
+
+  <p>في مقدمة الكتاب يشرح الخوارزمي لماذا كتبه. يقول، بترجمة عن ترجمة روزن الإنجليزية، إنه أراد أن يضع ما هو «أيسر وأنفع في الحساب، مما يحتاج إليه الناس دائمًا في المواريث والوصايا والقسمة والدعاوى والتجارة، وفي كل معاملاتهم، وفي مساحة الأراضي وحفر القنوات والحساب الهندسي». لاحظ أن القائمة كلها أعمال يومية، وأن الجبر لم يُكتب ليكون علمًا مجردًا في البداية، بل ليحلّ مسائل لها ثمن.</p>
+
+  <p>وقبل أن يبدأ، يشرح الأعداد شرحًا يبدو لنا بديهيًا: كل عدد مركّب من آحاد، وكل عدد يقبل القسمة إلى آحاد، والأعداد تتدرج من واحد إلى عشرة، ثم تتكرر العشرة اثنتين وثلاثًا حتى المئة، ثم المئة كذلك حتى الألف. هذه الفقرة قد تبدو زائدة عن الحاجة، لكنها كانت ضرورية: لبناء حساب على الأعداد تحتاج أولًا أن تقول ما هو العدد.</p>
+
+  <p>ثم يعرّف أدواته بثلاث كلمات: <b>الجذر</b> وهو المجهول (س في لغتنا)، و<b>المال</b> وهو مربع الجذر (س<sup>2</sup>)، و<b>العدد</b> وهو الثابت. وكل معادلة عنده، أيا كان شكلها، تُردّ إلى واحدة من ست صور فقط، لأن الأعداد السالبة لم تكن في متناوله، فكان لا بد أن يفصل حالات المعادلة بحسب موضع المجهول من الطرفين:</p>
+
+  <ul class="forms">
+    <li><span class="n">١</span><span class="w">أموال تساوي جذورًا</span><span class="m">س<sup>2</sup> = ٦س</span></li>
+    <li><span class="n">٢</span><span class="w">أموال تساوي عددًا</span><span class="m">س<sup>2</sup> = ٩</span></li>
+    <li><span class="n">٣</span><span class="w">جذور تساوي عددًا</span><span class="m">٦س = ٢٤</span></li>
+    <li><span class="n">٤</span><span class="w">أموال وجذور تساوي عددًا</span><span class="m">س<sup>2</sup> + ١٠س = ٣٩</span></li>
+    <li><span class="n">٥</span><span class="w">أموال وعدد تساوي جذورًا</span><span class="m">س<sup>2</sup> + ٢١ = ١٠س</span></li>
+    <li><span class="n">٦</span><span class="w">جذور وعدد تساوي أموالًا</span><span class="m">٣س + ٤ = س<sup>2</sup></span></li>
+  </ul>
+
+  <p>ولردّ أي معادلة إلى إحدى هذه الصور، يستخدم عمليتين أعطى الكتاب اسمه منهما:</p>
+
+  <div class="defn">
+    <div class="term"><b>الجبر</b><span>al-jabr</span></div>
+    <p>«الإتمام» أو «الإصلاح»: إزالة الحد الناقص من المعادلة بإضافته إلى الطرفين. مثال من كتابه: <span class="eq" dir="ltr">س<sup>2</sup> = ٤٠س − ٤س<sup>2</sup></span> تصبح <span class="eq" dir="ltr">٥س<sup>2</sup> = ٤٠س</span>. الحد السالب انتقل، فاكتملت المعادلة.</p>
+  </div>
+
+  <div class="defn">
+    <div class="term"><b>المقابلة</b><span>al-muqābala</span></div>
+    <p>«الموازنة»: إسقاط الحدود المتشابهة من الطرفين. مثال: <span class="eq" dir="ltr">٥٠ + ٣س + س<sup>2</sup> = ٢٩ + ١٠س</span> تصبح بعد مقابلتين <span class="eq" dir="ltr">٢١ + س<sup>2</sup> = ٧س</span>؛ مرة للأعداد ومرة للجذور.</p>
+  </div>
+
+  <p>هاتان العمليتان هما جوهر ما نسميه اليوم «حل المعادلة»: نقل الحدود وتجميعها. ومع أن الصياغة شفهية بالكامل، بلا رموز ولا أقواس ولا علامة يساوي، فإن البنية هي بنية الجبر التي ندرّسها: معادلة، ثم تبسيط، ثم حل، ثم تحقق.</p>
+
+  <p>وبعد الصور الست يشرح الخوارزمي طريقة حل كل صورة، ويعطي لكل حل برهانًا هندسيًا. وفي القسم الثاني من الكتاب يطبّق ذلك على مسائل المواريث: كيف يُحسب نصيب الزوجة أو الأم أو الابن عندما تكون الوصية مجهولة، أو الدين غير محدد، أو الورثة أنفسهم فيهم من يرث بحجب غيره. هنا يظهر سبب حاجته للجبر أصلًا: مسائل المواريث تولّد معادلات بكسور ومجهولات لا تُحلّ بالحساب العادي خطوة بخطوة.</p>
+
+  <p>ثم ينتقل إلى حساب المساحات والأحجام: الدائرة، والكرة، والمخروط، والهرم. هذا القسم أقرب إلى كتب الحساب الهندية والعبرية منه إلى الهندسة اليونانية، وهو موضع اختلاف بين المؤرخين في مدى اطلاعه على «أصول» أقليدس. ثم يُغلق الكتاب بفصل في الوصايا.</p>
+
+  <p>وما يميّز الكتاب ليس أنه حلّ معادلات من الدرجة الثانية، فهذه حُلّت قبله في بابل والهند واليونان. ما يميّزه أنه رتّبها: جعل المعادلة نفسها موضوعًا للدراسة، لا وسيلة لحل مسألة بعينها، وحدّد صورها الممكنة كلها، وأعطى لكل صورة طريقة عامة. هذا التحويل، من «مسائل تُحلّ» إلى «علم يُدرَّس»، هو الذي جعل المؤرخين يسمّونه أول كتاب جبر.</p>
+
+  <h2 id="s5"><span class="sec-num">٠٥</span>مسألة واحدة، بالرسم</h2>
+
+  <p>خُذ المثال الذي بنى عليه الكتاب أشهر براهينه: مال وجذور تساوي عددًا. «مال وعشرة جذور يساوي تسعة وثلاثين»: <span class="eq" dir="ltr">س<sup>2</sup> + ١٠س = ٣٩</span>. الحل الذي يعطيه الخوارزمي بالكلام: خُذ نصف الجذور، وهو خمسة، واضربها في نفسها، تصير خمسة وعشرين، أضفها إلى التسعة والثلاثين تصير أربعة وستين، خُذ جذرها وهو ثمانية، اطرح منه نصف الجذور خمسة، يبقى ثلاثة، وهو الجذر، والمال تسعة.</p>
+
+  <p>ثم يرسم. المربع الأول هو المال، ضلعه س. ولإضافة عشرة جذور إليه نقسم العشرة على أربعة، ونضيف حول المربع أربعة مستطيلات عرض كل واحد اثنان ونصف وطول س، فتصير مساحتها مجتمعة عشرة في س. الشكل الناتج مربع ناقص أربع زوايا. نُكمل الزوايا بأربعة مربعات صغيرة، مساحة كل واحد ستة وربع، فتكون المساحة الكاملة أربعة وستين، وضلعها ثمانية. وضلع المربع الكبير هو س زائد اثنين ونصف من كل جهة، أي س + ٥ = ٨، فس = ٣.</p>
+
+  <div class="fig-desktop"><svg viewBox="0 0 840 340" role="img" style="direction:rtl" aria-label="ثلاث خطوات لبناء المربع الكامل: المربع، ثم أربعة مستطيلات، ثم أربعة مربعات صغيرة"><rect x="635" y="83" width="90" height="90" fill="rgba(92,107,52,0.26)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><text x="680" y="137" text-anchor="middle" font-family="Amiri, serif" font-size="26" fill="#2c3320">س</text><text x="656" y="120" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="13" fill="#2c3320">٢</text><text x="680" y="308" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="13.5" fill="#6d6759">١. المربع وحده</text><rect x="355" y="83" width="90" height="90" fill="rgba(92,107,52,0.26)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><rect x="355" y="8" width="90" height="75" fill="rgba(92,107,52,0.06)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><rect x="355" y="173" width="90" height="75" fill="rgba(92,107,52,0.06)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><rect x="280" y="83" width="75" height="90" fill="rgba(92,107,52,0.06)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><rect x="445" y="83" width="75" height="90" fill="rgba(92,107,52,0.06)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><text x="400" y="56" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="15" fill="#2c3320" opacity="0.85">١٠س</text><text x="400" y="137" text-anchor="middle" font-family="Amiri, serif" font-size="26" fill="#2c3320">س</text><text x="376" y="120" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="13" fill="#2c3320">٢</text><text x="400" y="308" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="13.5" fill="#6d6759">٢. نضيف عشرة جذور</text><rect x="75" y="83" width="90" height="90" fill="rgba(92,107,52,0.26)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><rect x="75" y="8" width="90" height="75" fill="rgba(92,107,52,0.06)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><rect x="75" y="173" width="90" height="75" fill="rgba(92,107,52,0.06)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><rect x="0" y="83" width="75" height="90" fill="rgba(92,107,52,0.06)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><rect x="165" y="83" width="75" height="90" fill="rgba(92,107,52,0.06)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><rect x="0" y="8" width="75" height="75" fill="rgba(92,107,52,0.22)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><text x="37" y="51" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="11" fill="#2c3320" opacity="0.9">٦٫٢٥</text><rect x="165" y="8" width="75" height="75" fill="rgba(92,107,52,0.22)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><text x="202" y="51" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="11" fill="#2c3320" opacity="0.9">٦٫٢٥</text><rect x="0" y="173" width="75" height="75" fill="rgba(92,107,52,0.22)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><text x="37" y="216" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="11" fill="#2c3320" opacity="0.9">٦٫٢٥</text><rect x="165" y="173" width="75" height="75" fill="rgba(92,107,52,0.22)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><text x="202" y="216" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="11" fill="#2c3320" opacity="0.9">٦٫٢٥</text><line x1="0" y1="262" x2="240" y2="262" stroke="#5c6b34" stroke-width="1"/><line x1="0" y1="255" x2="0" y2="269" stroke="#5c6b34" stroke-width="1"/><line x1="240" y1="255" x2="240" y2="269" stroke="#5c6b34" stroke-width="1"/><text x="120" y="288" text-anchor="middle" font-family="Amiri, serif" font-size="18" fill="#5c6b34">٨</text><text x="120" y="137" text-anchor="middle" font-family="Amiri, serif" font-size="26" fill="#2c3320">س</text><text x="96" y="120" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="13" fill="#2c3320">٢</text><text x="120" y="326" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="13.5" fill="#6d6759">٣. نُكمل المربع</text></svg></div><div class="fig-mobile"><svg viewBox="0 0 300 1000" role="img" style="direction:rtl" aria-label="ثلاث خطوات لبناء المربع الكامل: المربع، ثم أربعة مستطيلات، ثم أربعة مربعات صغيرة"><rect x="105" y="85" width="90" height="90" fill="rgba(92,107,52,0.26)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><text x="150" y="139" text-anchor="middle" font-family="Amiri, serif" font-size="26" fill="#2c3320">س</text><text x="126" y="122" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="13" fill="#2c3320">٢</text><text x="150" y="310" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="13.5" fill="#6d6759">١. المربع وحده</text><rect x="105" y="415" width="90" height="90" fill="rgba(92,107,52,0.26)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><rect x="105" y="340" width="90" height="75" fill="rgba(92,107,52,0.06)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><rect x="105" y="505" width="90" height="75" fill="rgba(92,107,52,0.06)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><rect x="30" y="415" width="75" height="90" fill="rgba(92,107,52,0.06)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><rect x="195" y="415" width="75" height="90" fill="rgba(92,107,52,0.06)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><text x="150" y="388" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="15" fill="#2c3320" opacity="0.85">١٠س</text><text x="150" y="469" text-anchor="middle" font-family="Amiri, serif" font-size="26" fill="#2c3320">س</text><text x="126" y="452" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="13" fill="#2c3320">٢</text><text x="150" y="640" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="13.5" fill="#6d6759">٢. نضيف عشرة جذور</text><rect x="105" y="745" width="90" height="90" fill="rgba(92,107,52,0.26)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><rect x="105" y="670" width="90" height="75" fill="rgba(92,107,52,0.06)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><rect x="105" y="835" width="90" height="75" fill="rgba(92,107,52,0.06)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><rect x="30" y="745" width="75" height="90" fill="rgba(92,107,52,0.06)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><rect x="195" y="745" width="75" height="90" fill="rgba(92,107,52,0.06)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><rect x="30" y="670" width="75" height="75" fill="rgba(92,107,52,0.22)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><text x="67" y="713" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="11" fill="#2c3320" opacity="0.9">٦٫٢٥</text><rect x="195" y="670" width="75" height="75" fill="rgba(92,107,52,0.22)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><text x="232" y="713" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="11" fill="#2c3320" opacity="0.9">٦٫٢٥</text><rect x="30" y="835" width="75" height="75" fill="rgba(92,107,52,0.22)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><text x="67" y="878" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="11" fill="#2c3320" opacity="0.9">٦٫٢٥</text><rect x="195" y="835" width="75" height="75" fill="rgba(92,107,52,0.22)" stroke="#2c3320" stroke-width="1.1" stroke-opacity="0.8"/><text x="232" y="878" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="11" fill="#2c3320" opacity="0.9">٦٫٢٥</text><line x1="30" y1="924" x2="270" y2="924" stroke="#5c6b34" stroke-width="1"/><line x1="30" y1="917" x2="30" y2="931" stroke="#5c6b34" stroke-width="1"/><line x1="270" y1="917" x2="270" y2="931" stroke="#5c6b34" stroke-width="1"/><text x="150" y="950" text-anchor="middle" font-family="Amiri, serif" font-size="18" fill="#5c6b34">٨</text><text x="150" y="799" text-anchor="middle" font-family="Amiri, serif" font-size="26" fill="#2c3320">س</text><text x="126" y="782" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="13" fill="#2c3320">٢</text><text x="150" y="988" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="13.5" fill="#6d6759">٣. نُكمل المربع</text></svg></div>
+
+  <p>هذا البرهان هو الجواب على سؤال قديم: هل كان الخوارزمي يعرف «أصول» أقليدس؟ الشكل نفسه موجود في الكتاب الثاني من الأصول، لكن الخوارزمي لا يستخدم تعريفات ولا مسلّمات ولا طريقة أقليدس في البرهان، بل يرسم ويقيس. من الباحثين من رأى في ذلك دليلًا على اطلاع غير مباشر، ومنهم من قال إن هندسته أقرب إلى التقليد العبري في «مشنات هاميدوت»، ومنهم من قال إنه لا يعرف أقليدس أصلًا. المسألة لم تُحسم، وهي مسألة مهمة: إن كان قد قرأ الأصول فالبرهان استعارة، وإن لم يقرأها فهو اكتشاف.</p>
+
+  <div class="plate wide">
+    <figure>
+      <img src="al-jabr-title.jpg" alt="صفحة العنوان في مخطوطة الجبر والمقابلة" loading="lazy">
+      <figcaption>صفحة العنوان في مخطوطة «الجبر والمقابلة». ملكية عامة، ويكيميديا كومنز.</figcaption>
+    </figure>
+    <div class="text">
+      <h3>اسم الكتاب على المخطوطة</h3>
+      <p>النسخة العربية الوحيدة الباقية من كتاب الجبر محفوظة في مكتبة بودليان بأكسفورد، ونُشرت لأول مرة بترجمة إنجليزية كاملة سنة ١٨٣١ على يد فريدريك روزن، ومعه النص العربي. وعلى هذه النسخة بنى كل من جاء بعده تقريبًا، ومنها أخذنا المسائل والبراهين في هذا الملف.</p>
+      <p>وفي ٢٠٠٩ صدرت طبعة نقدية جديدة بتحرير رشدي راشد، أعادت قراءة النص ومقارنته بالنسخ والاقتباسات، وهي المرجع الأكاديمي اليوم لمن يريد العمل على الأصل لا على الترجمة.</p>
+    </div>
+  </div>
+
+  <h2 id="s6"><span class="sec-num">٠٦</span>الحساب بالهندي: الكتاب المفقود</h2>
+
+  <p>الكتاب الثاني أهم من الأول في تاريخ الحضارة، وأقل منه حظًا في الوصول. كتب الخوارزمي كتابًا في الحساب بالأرقام الهندية، يشرح فيه النظام الذي نستخدمه اليوم: تسعة أرقام وصفر، وكل رقم له قيمة بحسب موضعه، والعمليات الأربع تُنفَّذ على هذا الأساس. هذا الكتاب هو الذي عرّف العالم الإسلامي ثم أوروبا بالنظام الذي جعل الحساب ممكنًا على الورق.</p>
+
+  <p>لكن النص العربي لم يصل. ما وصل هو ترجمة لاتينية، والترجمة نفسها تغيّرت عن الأصل: عنوانها «Algoritmi de numero Indorum»، أي «الخوارزمي في الحساب الهندي»، وهي معروفة من مخطوط في مكتبة جامعة كامبريدج يبدأ بعبارة «Dixit algorizmi»، أي «قال الخوارزمي». الباحثون اليوم لا يعدّونها ترجمة حرفية، بل إحدى صيغ عدة كُتبت في أوروبا في القرن الثاني عشر اعتمادًا على كتابه، حتى إن عنوان الأصل العربي نفسه غير معروف على وجه اليقين.</p>
+
+  <figure class="wide narrow">
+    <img src="dixit-page.jpg" alt="صفحة من مخطوطة Dixit algorizmi" loading="lazy">
+    <figcaption><b>«Dixit algorizmi».</b> أول كلمات الصيغة اللاتينية لكتاب الخوارزمي في الحساب: «قال الخوارزمي». من هذه الكلمة، محرّفة عبر اللاتينية، جاءت كلمة algorithm. ملكية عامة، ويكيميديا كومنز.</figcaption>
+  </figure>
+
+  <p>ونعرف من مضمون الكتاب أنه كان يشرح الحساب على «التخت»: لوح مغطى بغبار ناعم أو رمل، يُكتب عليه بالقلم فيُمسح بسهولة. هذا التفصيل يفسّر لماذا لم يعمّر النظام فورًا: الحساب على الغبار يحتاج يدًا ماهرة، ولا يترك أثرًا. وبعد قرن ونصف تقريبًا جاء أبو الحسن الأقلیدسي فشرح طريقة تُكتب بها الأرقام على الورق مباشرة، فصارت الحسابات قابلة للحفظ والتفتيش والتصحيح.</p>
+
+  <p>وفي هذا الكتاب تحديدًا يظهر الصفر كعلامة موضع، أي كرقم يُملأ به الفراغ في المرتبة الفارغة. الفكرة نفسها هندية، لكن الشرح المنهجي الذي جعلها قابلة للتعليم هو ما فعله الخوارزمي، وهو ما يجعل المؤرخين يصفون كتابه بأنه أول عرض منهجي لنظام الموضع العشري في العالم الغربي.</p>
+
+  <p>والدليل على أثره ليس النص بل عدد ما بُني عليه: أربع صيغ لاتينية على الأقل باقية، تُنسب إحداها إلى أديلارد الباثي الذي ترجم الجداول الفلكية سنة ١١٢٦، وواحدة أخرى تُعرف بـ«Liber Pulveris»، أي «كتاب الغبار»، وهو اسم التخت نفسه. أي أن كتابًا مفقودًا بالعربية أنتج أربعة كتب لاتينية، ومنها دخلت الأرقام إلى أوروبا.</p>
+
+  <h2 id="s7"><span class="sec-num">٠٧</span>الزيج: السماء في جداول</h2>
+
+  <p>الكتاب الثالث بالحجم هو «الزيج السند هند»: زيج، أي مجموعة جداول فلكية، والسند هند تحريف لكلمة «سيدهانتا» السنسكريتية، أي كتاب الفلك. عمل الخوارزمي فيه أنثروبولوجيًا كان مختلفًا عن عمله في الجبر: هنا لم يبتكر موضوعًا، بل نقل وامتلك. الأساس هندي، وأكثر القيم التي بنى عليها جداوله جاءت من فلكيي الهند، وبخاصة «البراهما سيدهانتا» لبراهماجوبتا، لكن الشكل والتنظيم والنطاق صاروا عربيين.</p>
+
+  <p>الكتاب في نحو سبعة وثلاثين بابًا ومئة وستة عشر جدولًا: تقاويم، وحساب مواضع الشمس والقمر والكواكب الخمسة المعروفة، وجداول الجيوب (الساين) والظلال، وحساب المثلثات الكروي، وجداول التنجيم، وحساب الكسوف والخسوف، والاختلاف المنظر، ورؤية الهلال. ومن هذه الجداول اشتُقت أمور عملية بحتة: أوقات الصلاة، واتجاه القبلة، والتقويم.</p>
+
+  <p>وهنا تفصيلة دقيقة تشرح مكانته: جداول الزيج التي جاءت بعده، من المشرق إلى الأندلس، بُنيت على شكله هو. النص العربي مفقود، لكن نسخة منقّحة عملهَا الفلكي الأندلسي مسلمة المجريطي نحو سنة ١٠٠٠ وصلت، وتُرجمت إلى اللاتينية في ٢٦ يناير ١١٢٦ — والتاريخ محفوظ في المخطوط نفسه — ويُرجَّح أن المترجم هو أديلارد الباثي. ومن نسخ هذه الترجمة أربع محفوظة في شارتر وباريس ومدريد وأكسفورد.</p>
+
+  <p>ولم تكن الجداول مجرد اختصار للحساب. كانت أداة تحوّل علم الفلك من نقل نصوص إلى تنبؤ قابل للاختبار: إذا كانت الجداول تخطئ في موضع كوكب، فالمشكلة في النموذج لا في النص. هذا الانتقال، من النص إلى الجدول، هو ما يجعل تاريخ الفلك الإسلامي مختلفًا عن سابقه.</p>
+
+  <h2 id="s8"><span class="sec-num">٠٨</span>صورة الأرض</h2>
+
+  <p>«صورة الأرض» كتاب جغرافيا، أُنجز سنة ٨٣٣، وهو إعادة عمل ضخمة لكتاب «الجغرافيا» لبطليموس من القرن الثاني الميلادي. بنيته بسيطة ومحبطة لمن يقرأه اليوم: قائمة إحداثيات. ألفان وأربعمئة واثنان من المواضع — مدن وجبال وبحار وجزر وأنهار — مرتّبة بحسب «الأقاليم» المناخية، وداخل كل إقليم بحسب خط الطول.</p>
+
+  <p>لكن هذا الترتيب هو ما جعله أداة عمل: من القائمة يمكن استخراج خريطة، وهذا ما فعله الباحث هوبرت داونتشت في القرن العشرين، إذ أخذ الإحداثيات ونقلها على ورق رسم بياني ووصل نقاط الساحل، فحصل على صورة تقريبية للخريطة الأصلية المفقودة. النسخة العربية الباقية محفوظة في مكتبة جامعة ستراسبورغ، ومعها ترجمة لاتينية في مدريد، ولا تحتوي أي منهما خريطة العالم نفسها.</p>
+
+  <p>وأين اختلف عن بطليموس؟ في أمور يسهل قياسها. بطليموس قدّر طول البحر المتوسط بنحو ٦٣ درجة طول، والخوارزمي قدّره بنحو ٥٠ درجة، وهي قيمة قريبة جدًا من الصواب. ورسم المحيطين الأطلسي والهندي كمسطحات مفتوحة لا كبحار مغلقة كما فعل بطليموس. ووضع خط الطول الصفري عند «الجزر الخالدة» غرب إفريقيا، على نحو عشر درجات شرق خط بطليموس، وسار على خطه هذا معظم الجغرافيين المسلمين بعده.</p>
+
+  <p>واختلافه لم يكن في كل مكان بالتساوي: في المناطق التي كانت المعرفة المحلية متاحة له — بلاد الإسلام وإفريقيا والشرق الأقصى — كانت بياناته أدق من بطليموس بوضوح، وفي أوروبا كان ينقل عن بطليموس كما هو. هذا التوزيع نفسه يقول شيئًا عن طريقة عمله: لم يكن يخترع، بل كان يجمع ويصحّح حين يجد ما يصحّح به.</p>
+
+  <figure class="wide">
+    <img src="nile-map.jpg" alt="أقدم خريطة باقية للنيل في كتاب صورة الأرض" loading="lazy">
+    <figcaption><b>النيل في «صورة الأرض».</b> أقدم خريطة باقية للنيل، في مخطوطة كتاب الخوارزمي في الجغرافيا، مع نص عربي حولها. ملكية عامة، ويكيميديا كومنز.</figcaption>
+  </figure>
+
+  <h2 id="s9"><span class="sec-num">٠٩</span>أعمال أخرى</h2>
+
+  <p>ما بقي من كتبه أكثر مما يبدو من العنوانين الكبيرين. ابن النديم في «الفهرست» يذكر له قائمة، ومنها ما وصل ومنها ما عُرف بالاقتباس:</p>
+
+  <p><b>كتابان في الإسطرلاب</b>، أحدهما في استعماله والآخر في صناعته، وهما من أوائل ما كُتب بالعربية في هذا الموضوع. و<b>كتاب الرخامة</b> في المزاول الشمسية، أي الساعات التي تُقرأ من ظل الشمس، وله نسخة في إسطنبول. و<b>رسالة في استخراج تاريخ اليهود</b>، تشرح دورة التثبيت التسع عشرة، وقواعد معرفة يوم أول تشري، والفرق بين التاريخ العبري والتاريخ السلوقي، وحساب متوسط طول الشمس والقمر بالتقويم العبري — وهي مادة قريبة من عمل البيروني وموسى بن ميمون بعده. و<b>مقالتان</b> في اتساع الصباح (معرفة ساعة المشرق في كل بلد) وفي معرفة السمت من الارتفاع. و<b>كتاب التأريخ</b>، وهو كتاب أخبار لم يصل منه شيء، لكن أسقف نصيبين إليا بن شينايا اقتبس منه في القرن الحادي عشر، ووصل الاقتباس إلى سنة ١٦٩ هجرية.</p>
+
+  <p>وهناك عملان لا نستطيع إثبات نصيبه فيهما بدقة. الأول خريطة العالم التي أُعدّت للمأمون، ويُروى أنه أشرف على سبعين جغرافيًا يعملون عليها. والثاني قياس محيط الأرض: الرواية المشهورة أن فريقًا من علماء المأمون قاس طول درجة واحدة من خط الطول في سهل سنجار شمال العراق، فحصل على قيمة قريبة من الصواب، وأن الخوارزمي كان في هذا الفريق. المصادر التي تذكر ذلك متأخرة عن زمانه، ولا يوجد في كتب الخوارزمي نفسه ما يشير إلى مشاركته. الأمانة تقتضي أن نقول: هو من علماء المأمون، والقياس حدث في زمنه، أما دوره الشخصي فيه فخبر متأخر غير مؤكد.</p>
+
+  <h3 id="works">أعماله في نظرة</h3>
+
+  <div class="works">
+    <div class="works-row head">
+      <span>العمل</span><span>التاريخ</span><span>ما فيه</span><span>الحالة</span>
+    </div>
+    <div class="works-row">
+      <span class="t">المختصر في حساب الجبر والمقابلة</span>
+      <span class="d">نحو ٨٢٠</span>
+      <span class="c">ست صور للمعادلات، الجبر والمقابلة، براهين هندسية، مساحات وأحجام، المواريث</span>
+      <span class="s keep">باقٍ</span>
+    </div>
+    <div class="works-row">
+      <span class="t">كتاب الحساب بالهندي (الجمع والتفريق)</span>
+      <span class="d">نحو ٨٢٥</span>
+      <span class="c">الأرقام التسعة والصفر، نظام الموضع، العمليات الأربع، الحساب على التخت</span>
+      <span class="s lost">العربي مفقود</span>
+    </div>
+    <div class="works-row">
+      <span class="t">الزيج السند هند</span>
+      <span class="d">نحو ٨٢٠–٨٣٠</span>
+      <span class="c">٣٧ بابًا و١١٦ جدولًا: تقاويم، كواكب، جيوب، كسوف، رؤية الهلال</span>
+      <span class="s lost">العربي مفقود</span>
+    </div>
+    <div class="works-row">
+      <span class="t">صورة الأرض</span>
+      <span class="d">٨٣٣</span>
+      <span class="c">٢٤٠٢ إحداثيًا للمواضع، مرتّبة بالأقاليم، تصحيح لبطليموس</span>
+      <span class="s keep">باقٍ</span>
+    </div>
+    <div class="works-row">
+      <span class="t">كتاب الرخامة</span>
+      <span class="d">—</span>
+      <span class="c">المزاول الشمسية وقراءة الوقت من الظل</span>
+      <span class="s part">مخطوطات</span>
+    </div>
+    <div class="works-row">
+      <span class="t">كتابان في الإسطرلاب</span>
+      <span class="d">—</span>
+      <span class="c">صناعة الآلة واستعمالها</span>
+      <span class="s part">مخطوطات</span>
+    </div>
+    <div class="works-row">
+      <span class="t">رسالة في استخراج تاريخ اليهود</span>
+      <span class="d">—</span>
+      <span class="c">التقويم العبري، دورة التثبيت، حساب متوسط الشمس والقمر</span>
+      <span class="s keep">باقٍ</span>
+    </div>
+    <div class="works-row">
+      <span class="t">كتاب التأريخ</span>
+      <span class="d">—</span>
+      <span class="c">أخبار، وصل منه اقتباس عند إليا بن شينايا</span>
+      <span class="s lost">مفقود</span>
+    </div>
+  </div>
+
+  <h2 id="s10"><span class="sec-num">١٠</span>الطريق إلى أوروبا</h2>
+
+  <p>بين موت الخوارزمي نحو ٨٥٠ ودخول كتبه إلى أوروبا ثلاثة قرون. المسار الذي سلكته معروف في خطوطه الكبرى: من بغداد إلى الأندلس، ومن الأندلس إلى طليطلة، ومن طليطلة إلى مدارس أوروبا في القرن الثاني عشر، حيث كانت حركة ترجمة من العربية إلى اللاتينية يعمل فيها مترجمون مسلمون ويهود ومسيحيون، بعضهم يعرف العربية ولا يعرف اللاتينية، وبعضهم العكس، فيعملون في أزواج.</p>
+
+  <p>كتاب الجبر تُرجم مرتين كبيرتين: الأولى على يد روبرت الشستري في ١١٤٥، وعنوانها اللاتيني «Liber algebrae et almucabala» — ومنها دخلت كلمة algebra إلى اللاتينية ثم إلى لغات أوروبا. والثانية على يد جيرارد الكريموني، مترجم طليطلة الأشهر، الذي نقل إلى اللاتينية عشرات الكتب من بينها «المجسطي». ولا يُعرف على وجه الدقة أي النسختين قرأ من جاء بعده، لكن النسختين معًا ضمنتا أن الكتاب لم يُنسَ.</p>
+
+  <p>وفي ١٢٠٢ نشر ليوناردو البيزي، المعروف بفيبوناتشي، كتابه «Liber Abaci»، فعرض على أوروبا الحساب بالأرقام الهندية عرضًا كاملًا بعد أن تعلّمها في شمال إفريقيا. ومن هنا بدأ صراع طويل بين مدرستين: «الألغوريين» الذين يحسبون بالأرقام المكتوبة على الورق، و«الأباكيين» الذين يحسبون بالحصى على خطوط. الصراع استمر قرونًا، وانتهى لصالح الأرقام، واسم المدرسة الأولى مأخوذ من اسم الخوارزمي.</p>
+
+  <figure class="wide narrow">
+    <img src="abacus-woodcut.jpg" alt="رسم من مارغاريتا فيلوسوفيكا يظهر الحساب بين مدرستين" loading="lazy">
+    <figcaption><b>الحساب بين مدرستين.</b> من كتاب «مارغاريتا فيلوسوفيكا» (١٥٠٣): في الوسط تجلس «الحساب»، وعلى اليمين رجل يحسب بالحصى على خطوط، وعلى اليسار رجل يحسب بالأرقام المكتوبة على طاولة. الصورة من ملكية عامة، عبر ويكيميديا كومنز.</figcaption>
+  </figure>
+
+  <p>ثم جاءت الطباعة، فثبّتت النص. والنسخة العربية الوحيدة الباقية من الجبر، المحفوظة في أكسفورد، هي التي نُشرت سنة ١٨٣١ بالنص العربي ومعه ترجمة إنجليزية على يد فريدريك روزن، وهي التي عرّفت العالم الحديث بالكتاب. وفي ٢٠٠٩ صدرت الطبعة النقدية لرشدي راشد، فعاد البحث إلى الأصل بعد قرن وثلاثة أرباع من الاعتماد على ترجمة واحدة.</p>
+
+  <h2 id="s11"><span class="sec-num">١١</span>كلمتان من اسمه</h2>
+
+  <p>من كل ما كتبه الخوارزمي، بقي في اللغة كلمتان.</p>
+
+  <p><b>الجبر.</b> الكلمة العربية دخلت اللاتينية في عنوان ترجمة روبرت الشستري، وصارت <span dir="ltr">algebra</span>، ومنها إلى الإسبانية والإيطالية والفرنسية والإنجليزية. ولم تكن تعني في البداية «فرعًا من الرياضيات» بل العملية الأولى: إتمام المعادلة. ثم اتسعت الكلمة حتى صارت اسمًا للعلم كله، ثم صارت في القرن العشرين اسمًا لمادة دراسية يدرسها كل طالب في العالم.</p>
+
+  <p><b>الخوارزمي.</b> اسمه في اللاتينية صار <span dir="ltr">Algoritmi</span>، ومنه <span dir="ltr">algorismus</span>، ومنه <span dir="ltr">algorism</span>: اسم فنّ الحساب بالأرقام الهندية. وظلّت الكلمة تعني ذلك قرونًا: كتاب «algorismus» كان كتاب حساب. ثم في القرن العشرين، مع ظهور الحساب الآلي ونظرية الحساب، اتخذت الكلمة معناها الحديث: <span dir="ltr">algorithm</span>، أي إجراء محدّد من خطوات منتهية لحل مسألة. المعنى جديد، والكلمة عمرها ألف سنة، والرجل الذي جاءت منه لم يكن يعرف أنه يسمّي شيئًا لم يُخترع بعد.</p>
+
+  <p>وليس هذا كل ما بقي من اسمه في اللغات. الاسم نفسه صار في الإسبانية <span dir="ltr">guarismo</span>، أي الرقم، وفي البرتغالية <span dir="ltr">algarismo</span>، أي رقم أيضًا. أي أن اسم رجل واحد يعيش في لغات العالم في كلمتين: اسم العلم، واسم الرقم الذي يُحسب به.</p>
+
+  <h2 id="s12"><span class="sec-num">١٢</span>الأثر</h2>
+
+  <p>أثر الخوارزمي في الرياضيات يمكن اختصاره في جملة: قبل كتابه، كانت المسألة تُحلّ؛ وبعده، صارت المعادلة تُدرَس. هذا الفرق يبدو صغيرًا، لكنه الفرق بين الحرفة والعلم. المعادلة التي تُدرَس تحتاج لغة، وتحتاج تصنيفًا، وتحتاج طريقة عامة تعمل مع كل الأعداد لا مع أعداد بعينها. كل هذا في كتابه.</p>
+
+  <p>وبنى عليه من جاء بعده. أبو كامل المصري وسّع الجبر في القرن العاشر، والكرخي أضاف قواعد للجذور، وعمر الخيام صنّف المعادلات التكعيبية وحاول حلّها هندسيًا، وابن الهيثم وشرف الدين الطوسي عملا على معادلات أعلى من الثانية. وفي أوروبا، لم يتحوّل الجبر إلى ما نعرفه اليوم إلا في القرن السابع عشر، حين كتب فييت معادلاته بالحروف سنة ١٥٩١، ثم ديكارت في «الهندسة» سنة ١٦٣٧ فأدخل الترميز الهندسي الذي نستخدمه: س، ص، الأقواس، علامة التساوي. أي أن الصيغة التي ندرسها في المدارس هي الصيغة الأوروبية لفكرة عربية.</p>
+
+  <p>أما أثره في الحساب فربما أعمق. النظام العشري بالموضع، مع الصفر، هو ما جعل الحساب ممكنًا لغير المتخصصين: بدون نظام موضع، لا يوجد خوارزم حساب، وبدون خوارزم حساب، لا يوجد ما يُؤتمت. كل جهاز رقمي اليوم يعمل على تمثيل للأعداد قائم على الفكرة نفسها: قيمة الرقم بحسب موضعه. حين نقول إن الحاسوب يحسب، فإنه يحسب في نظام ورثناه من كتاب مفقود.</p>
+
+  <p>ولا يخلو الأمر من مبالغة في الاتجاه الآخر. تومر، في ترجمته لسيرته في «قاموس السيرة العلمية»، كتب أن إنجازه العلمي «كان في أفضل حالاته متوسطًا»، ورأى كروسلي أنه «قد لا يكون أصيلًا كثيرًا». ومن ناحية أخرى، يرى غاندز أن الخوارزمي «أحق بلقب أبي الجبر من ديوفنطس»، لأنه أول من علّم الجبر لذاته وبصورة ابتدائية. ويرى راشد أن أصالة تصوّره لا يمكن المبالغة فيها. الحقيقة بينهما على الأرجح: لم يخترع المعادلة، لكنه اخترع العلم الذي يدرسها، وهذا يكفي.</p>
+
+  <p>وبقي اسمه في السماء أيضًا: فوهة على الجانب البعيد من القمر تحمل اسمه، وكويكبان صغيران سُمّيا باسمه في الثمانينيات والتسعينيات. وطابع بريدي سوفييتي صدر سنة ١٩٨٣ بمناسبة مرور ١٢٠٠ سنة على ميلاده، وعليه صورة متخيَّلة لرجل لم يرسمه أحد في حياته.</p>
+
+  <div class="unknown" id="unknown">
+    <h2>ما لا نعرفه</h2>
+    <ul>
+      <li>مكان ميلاده. النسبة تقول خوارزم، والطبري يقول قُطربُّل قرب بغداد، وراشد يقرأ العبارة على أنها لشخصين. لا حسم.</li>
+      <li>سنتا الميلاد والوفاة. كل ما لدينا تقريب: نحو ٧٨٠ ونحو ٨٥٠، ولا يوم واحد بيقين.</li>
+      <li>هل قرأ أقليدس؟ كتابه يستخدم أشكالًا هندسية، لكن أحدًا لا يعرف إن كان درس «الأصول» أم أخذ الهندسة من مصادر أخرى.</li>
+      <li>هل شارك فعلًا في قياس محيط الأرض في سنجار؟ الرواية متأخرة عن زمانه، ولا تذكرها كتبه.</li>
+      <li>نص كتابه في الحساب. العربي مفقود، واللاتيني الذي بقي تغيّر عن الأصل، وعنوان الأصل نفسه غير معروف.</li>
+      <li>تاريخ كتابة الجبر بالضبط. نعرف أنه أُهدي إلى المأمون، وأن المأمون حكم بين ٨١٣ و٨٣٣.</li>
+      <li>شكله. كل الصور التي نراها له رُسمت بعد موته بألف سنة، ولا واحدة منها مبنية على وصف معاصر.</li>
+    </ul>
+  </div>
+
+  <h3 id="timeline">خط زمني</h3>
+  <ul class="timeline wide">
+    <li><span class="yr">٧٥١</span><span class="ev">معركة نهر طلاس، وروايات متأخرة عن وصول صناعة الورق إلى المشرق.</span></li>
+    <li><span class="yr">٧٦٢</span><span class="ev">تأسيس بغداد المدورة، وبداية تحوّلها إلى مركز علم وتجارة.</span></li>
+    <li><span class="yr">نحو ٧٧٠</span><span class="ev">بعثة هندية تصل إلى بلاط بغداد ومعها نصوص فلكية، ومنها ما عُرف بـ«السند هند».</span></li>
+    <li><span class="yr">نحو ٧٨٠</span><span class="ev">مولد الخوارزمي، في مكان غير محدد بيقين.</span></li>
+    <li><span class="yr">٧٨٦</span><span class="ev">هارون الرشيد خليفة، وبداية رعاية واسعة للترجمة والعلم.</span></li>
+    <li><span class="yr">٨١٣</span><span class="ev">المأمون خليفة بعد حرب مع أخيه، وتوسّع بيت الحكمة والمراصد.</span></li>
+    <li><span class="yr">نحو ٨٢٠</span><span class="ev">«المختصر في حساب الجبر والمقابلة»، مهدًى إلى المأمون.</span></li>
+    <li><span class="yr">نحو ٨٢٥</span><span class="ev">كتاب الحساب بالهندي، الذي لم يصل إلا بصيغ لاتينية.</span></li>
+    <li><span class="yr">٨٣٣</span><span class="ev">«صورة الأرض» بألفين وأربعمئة موضع.</span></li>
+    <li><span class="yr">نحو ٨٥٠</span><span class="ev">وفاته، في مكان غير معروف أيضًا.</span></li>
+    <li><span class="yr">نحو ١٠٠٠</span><span class="ev">المجريطي ينقّح «الزيج» في الأندلس.</span></li>
+    <li><span class="yr">١١٢٦</span><span class="ev">ترجمة لاتينية لجداول الزيج، يُرجَّح أنها لأديلارد الباثي.</span></li>
+    <li><span class="yr">١١٤٥</span><span class="ev">روبرت الشستري يترجم الجبر إلى اللاتينية، ومن العنوان تأتي كلمة algebra.</span></li>
+    <li><span class="yr">١٢٠٢</span><span class="ev">فيبوناتشي ينشر «Liber Abaci» فيعرض الأرقام الهندية على أوروبا.</span></li>
+    <li><span class="yr">١٥٠٣</span><span class="ev">«مارغاريتا فيلوسوفيكا»، وفيها صراع الحصى والأرقام مرسومًا.</span></li>
+    <li><span class="yr">١٨٣١</span><span class="ev">روزن ينشر النص العربي للجبر مع ترجمة إنجليزية.</span></li>
+    <li><span class="yr">٢٠٠٩</span><span class="ev">رشدي راشد ينشر الطبعة النقدية «بدايات الجبر».</span></li>
+  </ul>
+
+  <div class="sources" id="sources">
+    <h2>المصادر</h2>
+    <ul class="srclist">
+      <li>
+        <span class="src-name" dir="ltr">MacTutor History of Mathematics Archive</span>
+        <span class="src-desc">سيرة الخوارزمي بقلم J. J. O’Connor و E. F. Robertson، جامعة سانت أندروز: الحياة، الصور الست، الجبر والمقابلة، الزيج، الجغرافيا.</span>
+        <a dir="ltr" href="https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/" target="_blank" rel="noopener">mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/</a>
+      </li>
+      <li>
+        <span class="src-name" dir="ltr">Encyclopædia Britannica</span>
+        <span class="src-desc">مادة «al-Khwārizmī»: التواريخ التقريبية، بيت الحكمة، الكتب الثلاثة الكبرى، قياس سنجار.</span>
+        <a dir="ltr" href="https://www.britannica.com/biography/al-Khwarizmi" target="_blank" rel="noopener">britannica.com/biography/al-Khwarizmi</a>
+      </li>
+      <li>
+        <span class="src-name" dir="ltr">The Algebra of Mohammed ben Musa</span>
+        <span class="src-desc">تحرير وترجمة Frederic Rosen، لندن ١٨٣١: النص العربي والترجمة الإنجليزية، ومنه المسائل والبراهين والمقدمة.</span>
+        <a dir="ltr" href="https://archive.org/details/algebraofmohamme00khuwuoft" target="_blank" rel="noopener">archive.org/details/algebraofmohamme00khuwuoft</a>
+      </li>
+      <li>
+        <span class="src-name" dir="ltr">Al-Khwārizmī: The Beginnings of Algebra</span>
+        <span class="src-desc">تحرير ودراسة Roshdi Rashed، ساقي بوكس، ٢٠٠٩: الطبعة النقدية للنص، وقسم المواريث، وقراءة راشد لعبارة الطبري.</span>
+        <a dir="ltr" href="https://saqibooks.com/books/saqi/al-khwarizmi/" target="_blank" rel="noopener">saqibooks.com/books/saqi/al-khwarizmi/</a>
+      </li>
+      <li>
+        <span class="src-name" dir="ltr">Thus Spake al-Khwārizmī</span>
+        <span class="src-desc">J. N. Crossley و A. S. Henry، ترجمة إنجليزية لنص مخطوط كامبريدج Ii.vi.5، Historia Mathematica ١٧ (١٩٩٠)، ص ١٠٣–١٣١.</span>
+        <a dir="ltr" href="https://doi.org/10.1016/0315-0860(90)90048-I" target="_blank" rel="noopener">doi.org/10.1016/0315-0860(90)90048-I</a>
+      </li>
+      <li>
+        <span class="src-name" dir="ltr">The Fihrist of al-Nadīm</span>
+        <span class="src-desc">ابن النديم، «الفهرست»، ترجمة Bayard Dodge، دار نشر جامعة كولومبيا، ١٩٧٠: قائمة كتب الخوارزمي.</span>
+      </li>
+      <li>
+        <span class="src-name" dir="ltr">Dictionary of Scientific Biography</span>
+        <span class="src-desc">G. J. Toomer، مادة «Al-Khwārizmī»، المجلد السابع، ١٩٧٣: النسبة واللقبان، وقراءته النقدية لأعماله.</span>
+      </li>
+      <li>
+        <span class="src-name" dir="ltr">Wikipedia</span>
+        <span class="src-desc">مادة «Al-Khwarizmi»: تفاصيل الزيج والمخطوطات والتواريخ، مع مراجعها الأصلية، للمراجعة العامة.</span>
+        <a dir="ltr" href="https://en.wikipedia.org/wiki/Al-Khwarizmi" target="_blank" rel="noopener">en.wikipedia.org/wiki/Al-Khwarizmi</a>
+      </li>
+      <li>
+        <span class="src-name" dir="ltr">Wikimedia Commons</span>
+        <span class="src-desc">الصور: مخطوطات وخرائط ورسوم في الملكية العامة، ورابط كل ملف على صفحة الصورة نفسها.</span>
+        <a dir="ltr" href="https://commons.wikimedia.org/" target="_blank" rel="noopener">commons.wikimedia.org</a>
+      </li>
+    </ul>
+    <p class="note">الترجمة العربية لمقدمة الخوارزمي منقولة عن ترجمة روزن الإنجليزية، وليست نقلًا مباشرًا من المخطوط العربي، وقد أشرنا إلى ذلك في موضعه. المسائل الست والبرهان الهندسي كما وصفهما روزن. الروايات التي لا سند معاصر لها — خبر الورق في طلاس، ودور الخوارزمي في قياس سنجار — عُرضت في النص على أنها روايات متأخرة، لا كأخبار مؤكدة.</p>
+  </div>
+
+  <div class="author-box">
+    <div>
+      <b>AHMED GAMAA</b>
+      <span>Zewail City of Science and Technology</span>
+    </div>
+    <p>ملف مرجعي ضمن سلسلة «٢٠٠٠ عالم»: مقال لكل عالم، بمصادره، بلا اختلاق. كل ما في هذه الصفحة يمكن تتبعه إلى المصادر المذكورة أعلاه.</p>
+  </div>
+
+</article>
+</main>
+
+<footer>
+  <div class="inner">
+    <div>
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.2" y="1.2" width="21.6" height="21.6" fill="none" stroke="#5c6b34" stroke-width="1.7"/><rect x="8" y="8" width="8" height="8" fill="#5c6b34"/></svg>
+        <div><b>٢٠٠٠ عالم</b><span>AHMED GAMAA</span></div>
+      </a>
+      <p>سلسلة مكتوبة ومرئية عن العلماء الذين غيّروا طريقة تفكيرنا. كل ملف عن عالم واحد: حياته، كتبه، ما نعرفه عنه، وما لا نعرفه.</p>
+    </div>
+    <div>
+      <h4>السلسلة</h4>
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="alkhwarizmi.html">الخوارزمي</a></li>
+        <li><a href="index.html#articles">المقالات</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>في هذا الملف</h4>
+      <ul>
+        <li><a href="#s4">الجبر والمقابلة</a></li>
+        <li><a href="#s6">الحساب بالهندي</a></li>
+        <li><a href="#works">أعماله</a></li>
+        <li><a href="#sources">المصادر</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="base">
+    <span>AHMED GAMAA · Zewail City of Science and Technology</span>
+    <span>٢٠٢٦ · الخطوط: Amiri وIBM Plex Sans Arabic · الصور من مخطوطات في الملكية العامة</span>
+  </div>
+</footer>
+
+</body>
+</html>
