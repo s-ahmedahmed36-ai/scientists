@@ -718,7 +718,9 @@ body.rec-open #record{padding-top:26px}
 /* ---- hero: a cover, not a table header ---- */
 .hero{padding:clamp(44px,7vw,104px) 0 clamp(26px,3vw,44px)}
 .hero-kick{display:flex;justify-content:space-between;align-items:baseline;gap:14px 28px;flex-wrap:wrap;margin-bottom:clamp(26px,4vw,48px)}
-.hero-kick .kicker.r{color:var(--mut)}
+.hero-kick .kicker.r{color:rgba(240,244,249,.86)}
+.hero-kick .kicker{color:rgba(240,244,249,.88)}
+.hero-kick .kicker,.hero-kick .kicker.r{text-shadow:0 1px 2px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.85)}
 .wordmark{
   font-family:var(--display);font-weight:700;margin:0;
   font-size:clamp(66px,14.5vw,186px);line-height:.84;letter-spacing:-.015em;color:var(--ink);
@@ -735,7 +737,7 @@ body.rec-open #record{padding-top:26px}
   transition:background .15s,color .15s,border-color .15s,transform .12s;
 }
 .btn:hover{transform:translateY(-1px)}
-.btn.ghost{background:none;color:var(--ink);border-color:var(--line-2)}
+.btn.ghost{background:#0B0D10;color:var(--ink);border-color:var(--line-2)}
 .btn.ghost:hover{border-color:var(--acc);color:var(--acc)}
 
 /* ---- counters: a hairline strip, quiet ---- */
@@ -743,7 +745,7 @@ body.rec-open #record{padding-top:26px}
 .stat{padding:22px 0 20px}
 .stat b{font-family:var(--mono);font-size:clamp(26px,3.4vw,40px);font-weight:400;letter-spacing:-.02em;display:block;line-height:1;color:var(--ink)}
 .stat span{display:block;margin-top:10px;font-size:13.5px;color:var(--ink-2)}
-.stat em{display:block;margin-top:4px;font-family:var(--mono);font-style:normal;font-size:9px;letter-spacing:.16em;color:var(--mut)}
+.stat em{display:block;margin-top:4px;font-family:var(--mono);font-style:normal;font-size:9px;letter-spacing:.16em;color:#8E98A1}
 
 /* ---- archive bar: stays with you ---- */
 .toolbar{position:sticky;top:0;z-index:40;background:rgba(8,9,11,.94);
@@ -801,8 +803,8 @@ body.rec-open #record{padding-top:26px}
 .hc-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
 .hc-n{font-family:var(--mono);font-size:11px;color:var(--acc);letter-spacing:.12em}
 .hero-card h2{font-family:var(--display);font-weight:700;font-size:clamp(26px,2.9vw,40px);line-height:1.08;margin:16px 0 0;letter-spacing:-.01em}
-.hc-latin{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--mut);margin:8px 0 0}
-.hc-meta{font-family:var(--mono);font-size:10.5px;letter-spacing:.03em;color:var(--ink-2);margin:16px 0 0;line-height:1.8}
+.hc-latin{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:#B9C2CA;margin:8px 0 0}
+.hc-meta{font-family:var(--mono);font-size:11px;letter-spacing:.03em;color:#D3DAE0;margin:16px 0 0;line-height:1.8}
 .hc-dek{font-family:var(--ar);font-size:14.5px;line-height:1.75;color:var(--body);margin:12px 0 0}
 .hc-link{display:inline-block;margin-top:18px;font-family:var(--ar);font-size:13.5px;font-weight:600;color:var(--acc);text-decoration:none;border-bottom:1px solid rgba(198,242,78,.35);padding-bottom:3px}
 .hc-link:hover{border-color:var(--acc)}
@@ -838,6 +840,46 @@ body.rec-open #record{padding-top:26px}
   #record .wlist li:nth-last-child(-n+2){border-bottom:0}
 }
 
+/* ---- hero cover: a photograph of a library, graded down to ink ---- */
+.hero{position:relative;isolation:isolate;overflow:clip}
+.hero-bg{position:absolute;inset:0;z-index:0;overflow:hidden;
+  background:#08090B url("hero-library-2000.webp") no-repeat 50% 32%/cover}
+.hero-bg::after{
+  content:"";position:absolute;inset:0;
+  background:
+    linear-gradient(180deg,rgba(8,9,11,.62) 0,rgba(8,9,11,.10) 190px),
+    linear-gradient(180deg,rgba(8,9,11,.28) 0%,rgba(8,9,11,.18) 30%,rgba(8,9,11,.62) 58%,rgba(8,9,11,.95) 76%,#08090B 84%,#08090B 100%),
+    linear-gradient(270deg,rgba(8,9,11,.44) 0%,rgba(8,9,11,.16) 46%,rgba(8,9,11,0) 100%);
+}
+.hero > .wrap{position:relative;z-index:1}
+.hero-card{background:linear-gradient(180deg,rgba(9,10,13,.975),rgba(8,9,11,.955));
+  border-color:rgba(198,242,78,.22)}
+.hero-card .kicker{color:#8E98A1}
+@media(max-width:760px){
+  /* the photo covers the whole cover on narrow layouts, behind a scrim strong
+     enough that every line of text holds against the brightest part of it */
+  .hero-bg{inset:0;background-image:url("hero-library-780.webp");background-position:50% 34%}
+}
+/* ---- cover credit ---- */
+.credit{margin:18px 0 0;font-family:var(--ar);font-size:11.5px;line-height:1.8;color:var(--mut)}
+.credit a{color:var(--mut);text-decoration:underline;text-underline-offset:2px}
+.credit a:hover{color:var(--acc)}
+
+/* small mono labels over the photo must clear 4.5:1 measured */
+.hero-card .kicker{color:#98A2AB}
+.stat em{color:#98A2AB}
+
+/* the cover stacks below 900px: the photo then sits behind the whole text block,
+   so the scrim has to hold every line, not just the top band */
+@media(max-width:900px){
+  .hero-bg{inset:0;background-image:url("hero-library-780.webp");background-position:50% 34%}
+  .hero-bg::after{
+    background:linear-gradient(180deg,rgba(8,9,11,.74) 0%,rgba(8,9,11,.80) 24%,
+      rgba(8,9,11,.88) 48%,rgba(8,9,11,.95) 70%,#08090B 92%);
+  }
+  .hero .lede{color:#DCE3E9}
+}
+
 </style>
 </head>
 <body>
@@ -858,6 +900,7 @@ body.rec-open #record{padding-top:26px}
 </header>
 
 <section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
   <div class="wrap">
     <div class="hero-kick">
       <span class="kicker" dir="ltr"><i></i> ARCHIVE — <b id="total">2000</b> RECORDS</span>
@@ -975,6 +1018,7 @@ body.rec-open #record{padding-top:26px}
       <span>AHMED GAMAA · Zewail City of Science and Technology</span>
       <span>ثروة فكرية — INTELLECTUAL WEALTH</span>
     </div>
+    <p class="credit">صورة الغلاف: قاعة القراءة الرئيسية في مكتبة الكونغرس، تصوير كارول م. هايسميث، ٢٠٠٩ — ملكية عامة، من <a href="https://commons.wikimedia.org/wiki/File:Main_Reading_Room._View_from_above_showing_researcher_desks._Library_of_Congress_Thomas_Jefferson_Building,_Washington,_D.C._LCCN2011646836.tif" target="_blank" rel="noopener">Wikimedia Commons</a>.</p>
   </div>
 </footer>
 </body>
